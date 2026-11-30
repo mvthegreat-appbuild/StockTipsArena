@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-30T04:00:50.414504+00:00",
-  "total": 27,
+  "updated": "2026-11-30T05:14:03.053792+00:00",
+  "total": 28,
   "trades": [
     {
       "id": "bp-22",
@@ -129,7 +129,7 @@
       "link": "https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-pnb-cipla-aditya-birla-real-estate-shares-by-ganesh-dongre-of-anand-rathi-targets-stoploss-11795927770126.html"
     },
     {
-      "id": "bp-10",
+      "id": "bp-7",
       "symbol": "HAL",
       "name": "HAL",
       "advisor": "Motilal Oswal",
@@ -147,7 +147,7 @@
       "link": "https://www.livemint.com/market/stock-market-news/hal-glenmark-navin-fluorine-shares-top-3-stocks-to-buy-on-30-nov-check-expected-returns-stop-loss-target-price-11795923196432.html"
     },
     {
-      "id": "bp-11",
+      "id": "bp-8",
       "symbol": "GLENMARK",
       "name": "Glenmark",
       "advisor": "Motilal Oswal",
@@ -165,7 +165,7 @@
       "link": "https://www.livemint.com/market/stock-market-news/hal-glenmark-navin-fluorine-shares-top-3-stocks-to-buy-on-30-nov-check-expected-returns-stop-loss-target-price-11795923196432.html"
     },
     {
-      "id": "bp-12",
+      "id": "bp-9",
       "symbol": "NAVIN FLUORINE",
       "name": "Navin Fluorine",
       "advisor": "Motilal Oswal",
@@ -183,7 +183,7 @@
       "link": "https://www.livemint.com/market/stock-market-news/hal-glenmark-navin-fluorine-shares-top-3-stocks-to-buy-on-30-nov-check-expected-returns-stop-loss-target-price-11795923196432.html"
     },
     {
-      "id": "bp-13",
+      "id": "bp-10",
       "symbol": "2] BANK OF MAHARASHTRA",
       "name": "2] Bank of Maharashtra",
       "advisor": "Choice Broking",
@@ -201,7 +201,7 @@
       "link": "https://www.livemint.com/market/stock-market-news/best-stocks-to-buy-under-rs-100-niva-bupa-bank-of-maharashtra-ifci-by-sumeet-bagadia-targets-stoploss-11795893109036.html"
     },
     {
-      "id": "bp-14",
+      "id": "bp-11",
       "symbol": "3] IFCI",
       "name": "3] IFCI",
       "advisor": "Choice Broking",
@@ -219,7 +219,7 @@
       "link": "https://www.livemint.com/market/stock-market-news/best-stocks-to-buy-under-rs-100-niva-bupa-bank-of-maharashtra-ifci-by-sumeet-bagadia-targets-stoploss-11795893109036.html"
     },
     {
-      "id": "bp-15",
+      "id": "bp-12",
       "symbol": "1] MANAPPURAM FINANCE",
       "name": "1] Manappuram Finance",
       "advisor": "Choice Broking",
@@ -237,7 +237,7 @@
       "link": "https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-manappuram-finance-bel-sbi-life-by-sumeet-bagadia-targets-stoploss-nifty-bank-nifty-outlook-11795833212780.html"
     },
     {
-      "id": "bp-16",
+      "id": "bp-13",
       "symbol": "2] BEL",
       "name": "2] BEL",
       "advisor": "Choice Broking",
@@ -255,7 +255,7 @@
       "link": "https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-manappuram-finance-bel-sbi-life-by-sumeet-bagadia-targets-stoploss-nifty-bank-nifty-outlook-11795833212780.html"
     },
     {
-      "id": "bp-17",
+      "id": "bp-14",
       "symbol": "3] SBI LIFE",
       "name": "3] SBI Life",
       "advisor": "Choice Broking",
@@ -274,60 +274,6 @@
     },
     {
       "id": "bp-2",
-      "symbol": "1] NCC",
-      "name": "1] NCC",
-      "advisor": "Anand Rathi",
-      "source": "livemint.com",
-      "side": "BUY",
-      "horizon": "Short term",
-      "date": "27 Nov 2026",
-      "sortdate": "2026-11-27",
-      "entry": 130.0,
-      "sl": 124.0,
-      "target": 140.0,
-      "cmp": null,
-      "status": "active",
-      "note": "",
-      "link": "https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-under-rs-200-ncc-geojit-financial-patel-engineering-shares-by-mehul-kothari-of-anand-rathi-11795777963069.html"
-    },
-    {
-      "id": "bp-3",
-      "symbol": "2] GEOJIT FINANCIAL SERVICES",
-      "name": "2] Geojit Financial Services",
-      "advisor": "Anand Rathi",
-      "source": "livemint.com",
-      "side": "BUY",
-      "horizon": "Short term",
-      "date": "27 Nov 2026",
-      "sortdate": "2026-11-27",
-      "entry": 78.0,
-      "sl": 74.0,
-      "target": 85.0,
-      "cmp": null,
-      "status": "active",
-      "note": "",
-      "link": "https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-under-rs-200-ncc-geojit-financial-patel-engineering-shares-by-mehul-kothari-of-anand-rathi-11795777963069.html"
-    },
-    {
-      "id": "bp-4",
-      "symbol": "3] PATEL ENGINEERING",
-      "name": "3] Patel Engineering",
-      "advisor": "Anand Rathi",
-      "source": "livemint.com",
-      "side": "BUY",
-      "horizon": "Short term",
-      "date": "27 Nov 2026",
-      "sortdate": "2026-11-27",
-      "entry": 25.0,
-      "sl": 23.0,
-      "target": 30.0,
-      "cmp": null,
-      "status": "active",
-      "note": "",
-      "link": "https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-under-rs-200-ncc-geojit-financial-patel-engineering-shares-by-mehul-kothari-of-anand-rathi-11795777963069.html"
-    },
-    {
-      "id": "bp-5",
       "symbol": "KANSAI NEROLAC",
       "name": "Kansai Nerolac",
       "advisor": "Motilal Oswal",
@@ -345,7 +291,7 @@
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-tech-mahindra-angel-one-among-5-stock-recommendations-for-friday/trading-guide/slideshow/136196068.cms?from=mdr"
     },
     {
-      "id": "bp-6",
+      "id": "bp-3",
       "symbol": "TATA CONSUMER",
       "name": "Tata Consumer",
       "advisor": "Motilal Oswal",
@@ -363,7 +309,7 @@
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-tech-mahindra-angel-one-among-5-stock-recommendations-for-friday/trading-guide/slideshow/136196068.cms?from=mdr"
     },
     {
-      "id": "bp-7",
+      "id": "bp-4",
       "symbol": "AGARWAL EYE",
       "name": "Agarwal Eye",
       "advisor": "Motilal Oswal",
@@ -381,7 +327,7 @@
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-tech-mahindra-angel-one-among-5-stock-recommendations-for-friday/trading-guide/slideshow/136196068.cms?from=mdr"
     },
     {
-      "id": "bp-8",
+      "id": "bp-5",
       "symbol": "TECH MAHINDRA",
       "name": "Tech Mahindra",
       "advisor": "Motilal Oswal",
@@ -399,7 +345,7 @@
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-tech-mahindra-angel-one-among-5-stock-recommendations-for-friday/trading-guide/slideshow/136196068.cms?from=mdr"
     },
     {
-      "id": "bp-9",
+      "id": "bp-6",
       "symbol": "ANGEL ONE",
       "name": "Angel One",
       "advisor": "Motilal Oswal",
@@ -417,7 +363,25 @@
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-tech-mahindra-angel-one-among-5-stock-recommendations-for-friday/trading-guide/slideshow/136196068.cms?from=mdr"
     },
     {
-      "id": "bp-18",
+      "id": "bp-15",
+      "symbol": "DEVYANI INTERNATIONAL",
+      "name": "Devyani International",
+      "advisor": "HDFC Securities",
+      "source": "livemint.com",
+      "side": "BUY",
+      "horizon": "Short term",
+      "date": "26 Nov 2026",
+      "sortdate": "2026-11-26",
+      "entry": 124.6,
+      "sl": 119.0,
+      "target": 135.0,
+      "cmp": null,
+      "status": "active",
+      "note": "",
+      "link": "https://www.livemint.com/market/stock-market-news/devyani-intl-doms-industries-shares-top-2-stocks-to-buy-in-near-term-check-target-price-stop-loss-by-nagaraj-shetti-11795622752268.html"
+    },
+    {
+      "id": "bp-16",
       "symbol": "HE HAS ALSO RECOMMENDED A",
       "name": "He has also recommended a",
       "advisor": "Motilal Oswal",
@@ -435,58 +399,112 @@
       "link": "https://www.livemint.com/market/stock-market-news/persistent-systems-ather-energy-shares-top-2-stocks-to-buy-on-25-nov-check-expected-returns-stop-loss-target-price-11795486721247.html"
     },
     {
-      "id": "bp-19",
-      "symbol": "SHREE CEMENT",
-      "name": "Shree Cement",
-      "advisor": "Angel One",
-      "source": "timesofindia.indiatimes.com",
+      "id": "bp-28",
+      "symbol": "DEEPESH SARAWAGI HAS A",
+      "name": "Deepesh Sarawagi has a",
+      "advisor": "Choice Broking",
+      "source": "news9live.com",
       "side": "BUY",
       "horizon": "Short term",
-      "date": "20 Nov 2026",
-      "sortdate": "2026-11-20",
-      "entry": 25115.0,
-      "sl": 24500.0,
-      "target": 26000.0,
+      "date": "24 Nov 2026",
+      "sortdate": "2026-11-24",
+      "entry": 1700.0,
+      "sl": 1600.0,
+      "target": 1900.0,
       "cmp": null,
       "status": "active",
       "note": "",
-      "link": "https://timesofindia.indiatimes.com/business/india-business/top-stock-recommendations-for-november-20-2026-shree-cement-hyundai-motor-india-adani-power-stocks-to-buy-today/articleshow/136011005.cms"
+      "link": "https://www.news9live.com/business/markets/three-stocks-with-prospect-of-quick-gains-see-target-price-stop-loss-levels-from-brokerage-3027095"
+    },
+    {
+      "id": "bp-17",
+      "symbol": "APOLLO HOSPITALS",
+      "name": "Apollo Hospitals",
+      "advisor": "Prabhudas Lilladher",
+      "source": "univest.in",
+      "side": "BUY",
+      "horizon": "Short term",
+      "date": "23 Nov 2026",
+      "sortdate": "2026-11-23",
+      "entry": 8448.0,
+      "sl": 7000.0,
+      "target": 9800.0,
+      "cmp": null,
+      "status": "active",
+      "note": "",
+      "link": "https://univest.in/blogs/diwali-stock-picks-2026-pl-capital-top-10-stocks-to-buy-target-stop-loss"
+    },
+    {
+      "id": "bp-18",
+      "symbol": "DLF",
+      "name": "DLF",
+      "advisor": "Prabhudas Lilladher",
+      "source": "univest.in",
+      "side": "BUY",
+      "horizon": "Short term",
+      "date": "23 Nov 2026",
+      "sortdate": "2026-11-23",
+      "entry": 691.55,
+      "sl": 570.0,
+      "target": 860.0,
+      "cmp": null,
+      "status": "active",
+      "note": "",
+      "link": "https://univest.in/blogs/diwali-stock-picks-2026-pl-capital-top-10-stocks-to-buy-target-stop-loss"
+    },
+    {
+      "id": "bp-19",
+      "symbol": "GE VERNOVA T&D INDIA",
+      "name": "GE Vernova T&D India",
+      "advisor": "Prabhudas Lilladher",
+      "source": "univest.in",
+      "side": "BUY",
+      "horizon": "Short term",
+      "date": "23 Nov 2026",
+      "sortdate": "2026-11-23",
+      "entry": 3970.0,
+      "sl": 3400.0,
+      "target": 5100.0,
+      "cmp": null,
+      "status": "active",
+      "note": "",
+      "link": "https://univest.in/blogs/diwali-stock-picks-2026-pl-capital-top-10-stocks-to-buy-target-stop-loss"
     },
     {
       "id": "bp-20",
-      "symbol": "HYUNDAI MOTOR INDIA",
-      "name": "Hyundai Motor India",
-      "advisor": "Angel One",
-      "source": "timesofindia.indiatimes.com",
+      "symbol": "HBL ENGINEERING",
+      "name": "HBL Engineering",
+      "advisor": "Prabhudas Lilladher",
+      "source": "univest.in",
       "side": "BUY",
       "horizon": "Short term",
-      "date": "20 Nov 2026",
-      "sortdate": "2026-11-20",
-      "entry": 2219.0,
-      "sl": 2075.0,
-      "target": 2450.0,
+      "date": "23 Nov 2026",
+      "sortdate": "2026-11-23",
+      "entry": 799.35,
+      "sl": 670.0,
+      "target": 1000.0,
       "cmp": null,
       "status": "active",
       "note": "",
-      "link": "https://timesofindia.indiatimes.com/business/india-business/top-stock-recommendations-for-november-20-2026-shree-cement-hyundai-motor-india-adani-power-stocks-to-buy-today/articleshow/136011005.cms"
+      "link": "https://univest.in/blogs/diwali-stock-picks-2026-pl-capital-top-10-stocks-to-buy-target-stop-loss"
     },
     {
       "id": "bp-21",
-      "symbol": "ADANI POWER",
-      "name": "Adani Power",
-      "advisor": "Angel One",
-      "source": "timesofindia.indiatimes.com",
+      "symbol": "JINDAL STEEL",
+      "name": "Jindal Steel",
+      "advisor": "Prabhudas Lilladher",
+      "source": "univest.in",
       "side": "BUY",
       "horizon": "Short term",
-      "date": "20 Nov 2026",
-      "sortdate": "2026-11-20",
-      "entry": 211.0,
-      "sl": 201.0,
-      "target": 220.0,
+      "date": "23 Nov 2026",
+      "sortdate": "2026-11-23",
+      "entry": 1050.0,
+      "sl": 900.0,
+      "target": 1290.0,
       "cmp": null,
       "status": "active",
       "note": "",
-      "link": "https://timesofindia.indiatimes.com/business/india-business/top-stock-recommendations-for-november-20-2026-shree-cement-hyundai-motor-india-adani-power-stocks-to-buy-today/articleshow/136011005.cms"
+      "link": "https://univest.in/blogs/diwali-stock-picks-2026-pl-capital-top-10-stocks-to-buy-target-stop-loss"
     }
   ]
 }
