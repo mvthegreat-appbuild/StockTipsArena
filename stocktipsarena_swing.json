@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-01T07:09:10.080067+00:00",
-  "total": 20,
+  "updated": "2026-12-01T10:32:27.054948+00:00",
+  "total": 25,
   "trades": [
     {
-      "id": "bp-2",
+      "id": "bp-7",
       "symbol": "DIVIS LABORATORIES",
       "name": "Divis Laboratories",
       "advisor": "Motilal Oswal",
@@ -21,7 +21,7 @@
       "link": "https://www.livemint.com/market/stock-market-news/divis-lab-icici-bk-oberoi-realty-shares-top-3-stocks-to-buy-on-1-dec-check-expected-returns-stop-loss-target-price-11796086488835.html"
     },
     {
-      "id": "bp-3",
+      "id": "bp-8",
       "symbol": "ICICI BANK",
       "name": "ICICI Bank",
       "advisor": "Motilal Oswal",
@@ -39,7 +39,7 @@
       "link": "https://www.livemint.com/market/stock-market-news/divis-lab-icici-bk-oberoi-realty-shares-top-3-stocks-to-buy-on-1-dec-check-expected-returns-stop-loss-target-price-11796086488835.html"
     },
     {
-      "id": "bp-4",
+      "id": "bp-9",
       "symbol": "OBEROI REALTY",
       "name": "Oberoi Realty",
       "advisor": "Motilal Oswal",
@@ -57,7 +57,7 @@
       "link": "https://www.livemint.com/market/stock-market-news/divis-lab-icici-bk-oberoi-realty-shares-top-3-stocks-to-buy-on-1-dec-check-expected-returns-stop-loss-target-price-11796086488835.html"
     },
     {
-      "id": "bp-15",
+      "id": "bp-20",
       "symbol": "KALYAN JEWELLERS (INDIA)",
       "name": "Kalyan Jewellers (India)",
       "advisor": "Systematix",
@@ -75,7 +75,7 @@
       "link": "https://www.businesstoday.in/markets/trending-stocks/story/premier-energies-kalyan-page-industries-schneider-electric-check-fresh-targets-for-these-stocks-570403-2026-12-01"
     },
     {
-      "id": "bp-5",
+      "id": "bp-10",
       "symbol": "360 ONE",
       "name": "360 One",
       "advisor": "Motilal Oswal",
@@ -93,7 +93,7 @@
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/tech-picks-infosys-360-one-among-5-stocks-to-buy-for-up-to-35-returns-in-short-term/slideshow/136284447.cms"
     },
     {
-      "id": "bp-6",
+      "id": "bp-11",
       "symbol": "AFFLE",
       "name": "Affle",
       "advisor": "Motilal Oswal",
@@ -111,7 +111,7 @@
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/tech-picks-infosys-360-one-among-5-stocks-to-buy-for-up-to-35-returns-in-short-term/slideshow/136284447.cms"
     },
     {
-      "id": "bp-7",
+      "id": "bp-12",
       "symbol": "ZEN TECHNOLOGIES",
       "name": "Zen Technologies",
       "advisor": "Motilal Oswal",
@@ -129,7 +129,7 @@
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/tech-picks-infosys-360-one-among-5-stocks-to-buy-for-up-to-35-returns-in-short-term/slideshow/136284447.cms"
     },
     {
-      "id": "bp-8",
+      "id": "bp-13",
       "symbol": "INFOSYS",
       "name": "Infosys",
       "advisor": "Motilal Oswal",
@@ -147,7 +147,7 @@
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/tech-picks-infosys-360-one-among-5-stocks-to-buy-for-up-to-35-returns-in-short-term/slideshow/136284447.cms"
     },
     {
-      "id": "bp-9",
+      "id": "bp-14",
       "symbol": "BHARTI AIRTEL",
       "name": "Bharti Airtel",
       "advisor": "Motilal Oswal",
@@ -165,7 +165,7 @@
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/tech-picks-infosys-360-one-among-5-stocks-to-buy-for-up-to-35-returns-in-short-term/slideshow/136284447.cms"
     },
     {
-      "id": "bp-16",
+      "id": "bp-21",
       "symbol": "ICICI LIFE",
       "name": "ICICI Life",
       "advisor": "Motilal Oswal",
@@ -183,7 +183,7 @@
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-eternal-airtel-among-5-stock-recommendations-to-buy-for-tuesday/slideshow/136300558.cms"
     },
     {
-      "id": "bp-17",
+      "id": "bp-22",
       "symbol": "ETERNAL",
       "name": "Eternal",
       "advisor": "Motilal Oswal",
@@ -201,7 +201,7 @@
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-eternal-airtel-among-5-stock-recommendations-to-buy-for-tuesday/slideshow/136300558.cms"
     },
     {
-      "id": "bp-18",
+      "id": "bp-23",
       "symbol": "OBEROI REALTY",
       "name": "Oberoi Realty",
       "advisor": "Motilal Oswal",
@@ -219,7 +219,7 @@
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-eternal-airtel-among-5-stock-recommendations-to-buy-for-tuesday/slideshow/136300558.cms"
     },
     {
-      "id": "bp-19",
+      "id": "bp-24",
       "symbol": "GRASIM",
       "name": "Grasim",
       "advisor": "Motilal Oswal",
@@ -237,7 +237,7 @@
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-eternal-airtel-among-5-stock-recommendations-to-buy-for-tuesday/slideshow/136300558.cms"
     },
     {
-      "id": "bp-20",
+      "id": "bp-25",
       "symbol": "AIRTEL",
       "name": "Airtel",
       "advisor": "Motilal Oswal",
@@ -273,43 +273,7 @@
       "link": "https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-pnb-cipla-aditya-birla-real-estate-shares-by-ganesh-dongre-of-anand-rathi-targets-stoploss-11795927770126.html"
     },
     {
-      "id": "bp-10",
-      "symbol": "2] BANK OF MAHARASHTRA",
-      "name": "2] Bank of Maharashtra",
-      "advisor": "Choice Broking",
-      "source": "livemint.com",
-      "side": "BUY",
-      "horizon": "Short term",
-      "date": "29 Nov 2026",
-      "sortdate": "2026-11-29",
-      "entry": 95.73,
-      "sl": 91.5,
-      "target": 104.0,
-      "cmp": null,
-      "status": "active",
-      "note": "",
-      "link": "https://www.livemint.com/market/stock-market-news/best-stocks-to-buy-under-rs-100-niva-bupa-bank-of-maharashtra-ifci-by-sumeet-bagadia-targets-stoploss-11795893109036.html"
-    },
-    {
-      "id": "bp-11",
-      "symbol": "3] IFCI",
-      "name": "3] IFCI",
-      "advisor": "Choice Broking",
-      "source": "livemint.com",
-      "side": "BUY",
-      "horizon": "Short term",
-      "date": "29 Nov 2026",
-      "sortdate": "2026-11-29",
-      "entry": 58.52,
-      "sl": 56.0,
-      "target": 64.0,
-      "cmp": null,
-      "status": "active",
-      "note": "",
-      "link": "https://www.livemint.com/market/stock-market-news/best-stocks-to-buy-under-rs-100-niva-bupa-bank-of-maharashtra-ifci-by-sumeet-bagadia-targets-stoploss-11795893109036.html"
-    },
-    {
-      "id": "bp-12",
+      "id": "bp-15",
       "symbol": "HAL",
       "name": "HAL",
       "advisor": "Motilal Oswal",
@@ -327,7 +291,7 @@
       "link": "https://www.livemint.com/market/stock-market-news/hal-glenmark-navin-fluorine-shares-top-3-stocks-to-buy-on-30-nov-check-expected-returns-stop-loss-target-price-11795923196432.html"
     },
     {
-      "id": "bp-13",
+      "id": "bp-16",
       "symbol": "GLENMARK",
       "name": "Glenmark",
       "advisor": "Motilal Oswal",
@@ -345,7 +309,7 @@
       "link": "https://www.livemint.com/market/stock-market-news/hal-glenmark-navin-fluorine-shares-top-3-stocks-to-buy-on-30-nov-check-expected-returns-stop-loss-target-price-11795923196432.html"
     },
     {
-      "id": "bp-14",
+      "id": "bp-17",
       "symbol": "NAVIN FLUORINE",
       "name": "Navin Fluorine",
       "advisor": "Motilal Oswal",
@@ -361,6 +325,132 @@
       "status": "active",
       "note": "",
       "link": "https://www.livemint.com/market/stock-market-news/hal-glenmark-navin-fluorine-shares-top-3-stocks-to-buy-on-30-nov-check-expected-returns-stop-loss-target-price-11795923196432.html"
+    },
+    {
+      "id": "bp-18",
+      "symbol": "2] BANK OF MAHARASHTRA",
+      "name": "2] Bank of Maharashtra",
+      "advisor": "Choice Broking",
+      "source": "livemint.com",
+      "side": "BUY",
+      "horizon": "Short term",
+      "date": "29 Nov 2026",
+      "sortdate": "2026-11-29",
+      "entry": 95.73,
+      "sl": 91.5,
+      "target": 104.0,
+      "cmp": null,
+      "status": "active",
+      "note": "",
+      "link": "https://www.livemint.com/market/stock-market-news/best-stocks-to-buy-under-rs-100-niva-bupa-bank-of-maharashtra-ifci-by-sumeet-bagadia-targets-stoploss-11795893109036.html"
+    },
+    {
+      "id": "bp-19",
+      "symbol": "3] IFCI",
+      "name": "3] IFCI",
+      "advisor": "Choice Broking",
+      "source": "livemint.com",
+      "side": "BUY",
+      "horizon": "Short term",
+      "date": "29 Nov 2026",
+      "sortdate": "2026-11-29",
+      "entry": 58.52,
+      "sl": 56.0,
+      "target": 64.0,
+      "cmp": null,
+      "status": "active",
+      "note": "",
+      "link": "https://www.livemint.com/market/stock-market-news/best-stocks-to-buy-under-rs-100-niva-bupa-bank-of-maharashtra-ifci-by-sumeet-bagadia-targets-stoploss-11795893109036.html"
+    },
+    {
+      "id": "bp-2",
+      "symbol": "KANSAI NEROLAC",
+      "name": "Kansai Nerolac",
+      "advisor": "Motilal Oswal",
+      "source": "economictimes.indiatimes.com",
+      "side": "BUY",
+      "horizon": "Short term",
+      "date": "26 Nov 2026",
+      "sortdate": "2026-11-26",
+      "entry": 202.0,
+      "sl": 192.0,
+      "target": 225.0,
+      "cmp": null,
+      "status": "active",
+      "note": "",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-tech-mahindra-angel-one-among-5-stock-recommendations-for-friday/trading-guide/slideshow/136196068.cms?from=mdr"
+    },
+    {
+      "id": "bp-3",
+      "symbol": "TATA CONSUMER",
+      "name": "Tata Consumer",
+      "advisor": "Motilal Oswal",
+      "source": "economictimes.indiatimes.com",
+      "side": "BUY",
+      "horizon": "Short term",
+      "date": "26 Nov 2026",
+      "sortdate": "2026-11-26",
+      "entry": 1186.0,
+      "sl": 1130.0,
+      "target": 1300.0,
+      "cmp": null,
+      "status": "active",
+      "note": "",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-tech-mahindra-angel-one-among-5-stock-recommendations-for-friday/trading-guide/slideshow/136196068.cms?from=mdr"
+    },
+    {
+      "id": "bp-4",
+      "symbol": "AGARWAL EYE",
+      "name": "Agarwal Eye",
+      "advisor": "Motilal Oswal",
+      "source": "economictimes.indiatimes.com",
+      "side": "BUY",
+      "horizon": "Short term",
+      "date": "26 Nov 2026",
+      "sortdate": "2026-11-26",
+      "entry": 576.0,
+      "sl": 545.0,
+      "target": 630.0,
+      "cmp": null,
+      "status": "active",
+      "note": "",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-tech-mahindra-angel-one-among-5-stock-recommendations-for-friday/trading-guide/slideshow/136196068.cms?from=mdr"
+    },
+    {
+      "id": "bp-5",
+      "symbol": "TECH MAHINDRA",
+      "name": "Tech Mahindra",
+      "advisor": "Motilal Oswal",
+      "source": "economictimes.indiatimes.com",
+      "side": "BUY",
+      "horizon": "Short term",
+      "date": "26 Nov 2026",
+      "sortdate": "2026-11-26",
+      "entry": 1850.0,
+      "sl": 1776.0,
+      "target": 2000.0,
+      "cmp": null,
+      "status": "active",
+      "note": "",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-tech-mahindra-angel-one-among-5-stock-recommendations-for-friday/trading-guide/slideshow/136196068.cms?from=mdr"
+    },
+    {
+      "id": "bp-6",
+      "symbol": "ANGEL ONE",
+      "name": "Angel One",
+      "advisor": "Motilal Oswal",
+      "source": "economictimes.indiatimes.com",
+      "side": "BUY",
+      "horizon": "Short term",
+      "date": "26 Nov 2026",
+      "sortdate": "2026-11-26",
+      "entry": 355.0,
+      "sl": 341.0,
+      "target": 385.0,
+      "cmp": null,
+      "status": "active",
+      "note": "",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-tech-mahindra-angel-one-among-5-stock-recommendations-for-friday/trading-guide/slideshow/136196068.cms?from=mdr"
     }
   ]
 }
