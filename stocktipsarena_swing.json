@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-02T10:25:43.525689+00:00",
-  "total": 36,
+  "updated": "2026-12-02T13:00:25.845519+00:00",
+  "total": 33,
   "trades": [
     {
       "id": "bp-1",
@@ -57,7 +57,7 @@
       "link": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-jio-infosys-ntpc-3-technical-picks-by-ventura-for-up-to-21-gains-check-targets-stop-loss-11796197367233.html"
     },
     {
-      "id": "bp-14",
+      "id": "bp-11",
       "symbol": "SIGNATURE GLOBAL",
       "name": "Signature Global",
       "advisor": "Motilal Oswal",
@@ -75,7 +75,7 @@
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-castrol-india-signature-global-among-4-stocks-to-buy-for-wednesday/slideshow/136339075.cms"
     },
     {
-      "id": "bp-15",
+      "id": "bp-12",
       "symbol": "CASTROL INDIA",
       "name": "Castrol India",
       "advisor": "Motilal Oswal",
@@ -93,7 +93,7 @@
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-castrol-india-signature-global-among-4-stocks-to-buy-for-wednesday/slideshow/136339075.cms"
     },
     {
-      "id": "bp-16",
+      "id": "bp-13",
       "symbol": "GE SHIPPING",
       "name": "GE Shipping",
       "advisor": "Motilal Oswal",
@@ -111,7 +111,7 @@
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-castrol-india-signature-global-among-4-stocks-to-buy-for-wednesday/slideshow/136339075.cms"
     },
     {
-      "id": "bp-17",
+      "id": "bp-14",
       "symbol": "PIRAMAL PHARMA",
       "name": "Piramal Pharma",
       "advisor": "Motilal Oswal",
@@ -129,7 +129,7 @@
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-castrol-india-signature-global-among-4-stocks-to-buy-for-wednesday/slideshow/136339075.cms"
     },
     {
-      "id": "bp-18",
+      "id": "bp-15",
       "symbol": "DIVIS LABORATORIES",
       "name": "Divis Laboratories",
       "advisor": "Motilal Oswal",
@@ -147,7 +147,7 @@
       "link": "https://www.livemint.com/market/stock-market-news/divis-lab-icici-bk-oberoi-realty-shares-top-3-stocks-to-buy-on-1-dec-check-expected-returns-stop-loss-target-price-11796086488835.html"
     },
     {
-      "id": "bp-19",
+      "id": "bp-16",
       "symbol": "ICICI BANK",
       "name": "ICICI Bank",
       "advisor": "Motilal Oswal",
@@ -165,7 +165,7 @@
       "link": "https://www.livemint.com/market/stock-market-news/divis-lab-icici-bk-oberoi-realty-shares-top-3-stocks-to-buy-on-1-dec-check-expected-returns-stop-loss-target-price-11796086488835.html"
     },
     {
-      "id": "bp-20",
+      "id": "bp-17",
       "symbol": "OBEROI REALTY",
       "name": "Oberoi Realty",
       "advisor": "Motilal Oswal",
@@ -183,7 +183,7 @@
       "link": "https://www.livemint.com/market/stock-market-news/divis-lab-icici-bk-oberoi-realty-shares-top-3-stocks-to-buy-on-1-dec-check-expected-returns-stop-loss-target-price-11796086488835.html"
     },
     {
-      "id": "bp-31",
+      "id": "bp-28",
       "symbol": "KALYAN JEWELLERS (INDIA)",
       "name": "Kalyan Jewellers (India)",
       "advisor": "Systematix",
@@ -201,7 +201,7 @@
       "link": "https://www.businesstoday.in/amp/markets/trending-stocks/story/premier-energies-kalyan-page-industries-schneider-electric-check-fresh-targets-for-these-stocks-570403-2026-12-01"
     },
     {
-      "id": "bp-21",
+      "id": "bp-18",
       "symbol": "360 ONE",
       "name": "360 One",
       "advisor": "Motilal Oswal",
@@ -219,7 +219,7 @@
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/tech-picks-infosys-360-one-among-5-stocks-to-buy-for-up-to-35-returns-in-short-term/slideshow/136284447.cms?from=mdr"
     },
     {
-      "id": "bp-22",
+      "id": "bp-19",
       "symbol": "AFFLE",
       "name": "Affle",
       "advisor": "Motilal Oswal",
@@ -237,7 +237,7 @@
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/tech-picks-infosys-360-one-among-5-stocks-to-buy-for-up-to-35-returns-in-short-term/slideshow/136284447.cms?from=mdr"
     },
     {
-      "id": "bp-23",
+      "id": "bp-20",
       "symbol": "ZEN TECHNOLOGIES",
       "name": "Zen Technologies",
       "advisor": "Motilal Oswal",
@@ -255,7 +255,7 @@
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/tech-picks-infosys-360-one-among-5-stocks-to-buy-for-up-to-35-returns-in-short-term/slideshow/136284447.cms?from=mdr"
     },
     {
-      "id": "bp-24",
+      "id": "bp-21",
       "symbol": "INFOSYS",
       "name": "Infosys",
       "advisor": "Motilal Oswal",
@@ -273,7 +273,7 @@
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/tech-picks-infosys-360-one-among-5-stocks-to-buy-for-up-to-35-returns-in-short-term/slideshow/136284447.cms?from=mdr"
     },
     {
-      "id": "bp-25",
+      "id": "bp-22",
       "symbol": "BHARTI AIRTEL",
       "name": "Bharti Airtel",
       "advisor": "Motilal Oswal",
@@ -291,7 +291,7 @@
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/tech-picks-infosys-360-one-among-5-stocks-to-buy-for-up-to-35-returns-in-short-term/slideshow/136284447.cms?from=mdr"
     },
     {
-      "id": "bp-32",
+      "id": "bp-29",
       "symbol": "ICICI LIFE",
       "name": "ICICI Life",
       "advisor": "Motilal Oswal",
@@ -306,10 +306,10 @@
       "cmp": null,
       "status": "active",
       "note": "",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-eternal-airtel-among-5-stock-recommendations-to-buy-for-tuesday/buy-grasim-at-rs-3235-stop-loss-rs-3105-target-rs-3495/slideshow/136300492.cms?from=mdr"
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-eternal-airtel-among-5-stock-recommendations-to-buy-for-tuesday/buy-icici-life-at-rs-492-stop-loss-rs-468-target-rs-545/slideshow/136300555.cms?from=mdr"
     },
     {
-      "id": "bp-33",
+      "id": "bp-30",
       "symbol": "ETERNAL",
       "name": "Eternal",
       "advisor": "Motilal Oswal",
@@ -324,10 +324,10 @@
       "cmp": null,
       "status": "active",
       "note": "",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-eternal-airtel-among-5-stock-recommendations-to-buy-for-tuesday/buy-grasim-at-rs-3235-stop-loss-rs-3105-target-rs-3495/slideshow/136300492.cms?from=mdr"
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-eternal-airtel-among-5-stock-recommendations-to-buy-for-tuesday/buy-icici-life-at-rs-492-stop-loss-rs-468-target-rs-545/slideshow/136300555.cms?from=mdr"
     },
     {
-      "id": "bp-34",
+      "id": "bp-31",
       "symbol": "OBEROI REALTY",
       "name": "Oberoi Realty",
       "advisor": "Motilal Oswal",
@@ -342,10 +342,10 @@
       "cmp": null,
       "status": "active",
       "note": "",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-eternal-airtel-among-5-stock-recommendations-to-buy-for-tuesday/buy-grasim-at-rs-3235-stop-loss-rs-3105-target-rs-3495/slideshow/136300492.cms?from=mdr"
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-eternal-airtel-among-5-stock-recommendations-to-buy-for-tuesday/buy-icici-life-at-rs-492-stop-loss-rs-468-target-rs-545/slideshow/136300555.cms?from=mdr"
     },
     {
-      "id": "bp-35",
+      "id": "bp-32",
       "symbol": "GRASIM",
       "name": "Grasim",
       "advisor": "Motilal Oswal",
@@ -360,10 +360,10 @@
       "cmp": null,
       "status": "active",
       "note": "",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-eternal-airtel-among-5-stock-recommendations-to-buy-for-tuesday/buy-grasim-at-rs-3235-stop-loss-rs-3105-target-rs-3495/slideshow/136300492.cms?from=mdr"
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-eternal-airtel-among-5-stock-recommendations-to-buy-for-tuesday/buy-icici-life-at-rs-492-stop-loss-rs-468-target-rs-545/slideshow/136300555.cms?from=mdr"
     },
     {
-      "id": "bp-36",
+      "id": "bp-33",
       "symbol": "AIRTEL",
       "name": "Airtel",
       "advisor": "Motilal Oswal",
@@ -378,7 +378,7 @@
       "cmp": null,
       "status": "active",
       "note": "",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-eternal-airtel-among-5-stock-recommendations-to-buy-for-tuesday/buy-grasim-at-rs-3235-stop-loss-rs-3105-target-rs-3495/slideshow/136300492.cms?from=mdr"
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-eternal-airtel-among-5-stock-recommendations-to-buy-for-tuesday/buy-icici-life-at-rs-492-stop-loss-rs-468-target-rs-545/slideshow/136300555.cms?from=mdr"
     },
     {
       "id": "bp-4",
@@ -399,7 +399,7 @@
       "link": "https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-pnb-cipla-aditya-birla-real-estate-shares-by-ganesh-dongre-of-anand-rathi-targets-stoploss-11795927770126.html"
     },
     {
-      "id": "bp-26",
+      "id": "bp-23",
       "symbol": "HAL",
       "name": "HAL",
       "advisor": "Motilal Oswal",
@@ -417,7 +417,7 @@
       "link": "https://www.livemint.com/market/stock-market-news/hal-glenmark-navin-fluorine-shares-top-3-stocks-to-buy-on-30-nov-check-expected-returns-stop-loss-target-price-11795923196432.html"
     },
     {
-      "id": "bp-27",
+      "id": "bp-24",
       "symbol": "GLENMARK",
       "name": "Glenmark",
       "advisor": "Motilal Oswal",
@@ -435,7 +435,7 @@
       "link": "https://www.livemint.com/market/stock-market-news/hal-glenmark-navin-fluorine-shares-top-3-stocks-to-buy-on-30-nov-check-expected-returns-stop-loss-target-price-11795923196432.html"
     },
     {
-      "id": "bp-28",
+      "id": "bp-25",
       "symbol": "NAVIN FLUORINE",
       "name": "Navin Fluorine",
       "advisor": "Motilal Oswal",
@@ -454,60 +454,6 @@
     },
     {
       "id": "bp-5",
-      "symbol": "1] NCC",
-      "name": "1] NCC",
-      "advisor": "Anand Rathi",
-      "source": "livemint.com",
-      "side": "BUY",
-      "horizon": "Short term",
-      "date": "27 Nov 2026",
-      "sortdate": "2026-11-27",
-      "entry": 130.0,
-      "sl": 124.0,
-      "target": 140.0,
-      "cmp": null,
-      "status": "active",
-      "note": "",
-      "link": "https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-under-rs-200-ncc-geojit-financial-patel-engineering-shares-by-mehul-kothari-of-anand-rathi-11795777963069.html"
-    },
-    {
-      "id": "bp-6",
-      "symbol": "2] GEOJIT FINANCIAL SERVICES",
-      "name": "2] Geojit Financial Services",
-      "advisor": "Anand Rathi",
-      "source": "livemint.com",
-      "side": "BUY",
-      "horizon": "Short term",
-      "date": "27 Nov 2026",
-      "sortdate": "2026-11-27",
-      "entry": 78.0,
-      "sl": 74.0,
-      "target": 85.0,
-      "cmp": null,
-      "status": "active",
-      "note": "",
-      "link": "https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-under-rs-200-ncc-geojit-financial-patel-engineering-shares-by-mehul-kothari-of-anand-rathi-11795777963069.html"
-    },
-    {
-      "id": "bp-7",
-      "symbol": "3] PATEL ENGINEERING",
-      "name": "3] Patel Engineering",
-      "advisor": "Anand Rathi",
-      "source": "livemint.com",
-      "side": "BUY",
-      "horizon": "Short term",
-      "date": "27 Nov 2026",
-      "sortdate": "2026-11-27",
-      "entry": 25.0,
-      "sl": 23.0,
-      "target": 30.0,
-      "cmp": null,
-      "status": "active",
-      "note": "",
-      "link": "https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-under-rs-200-ncc-geojit-financial-patel-engineering-shares-by-mehul-kothari-of-anand-rathi-11795777963069.html"
-    },
-    {
-      "id": "bp-8",
       "symbol": "1] SWIGGY",
       "name": "1] Swiggy",
       "advisor": "Anand Rathi",
@@ -525,7 +471,7 @@
       "link": "https://www.livemint.com/market/stock-market-news/top-3-stocks-to-buy-swiggy-tata-chemicals-amber-enterprises-by-ganesh-dongre-of-anand-rathi-targets-stoploss-11795312924053.html"
     },
     {
-      "id": "bp-9",
+      "id": "bp-6",
       "symbol": "2] TATA CHEMICALS",
       "name": "2] Tata Chemicals",
       "advisor": "Anand Rathi",
@@ -543,7 +489,7 @@
       "link": "https://www.livemint.com/market/stock-market-news/top-3-stocks-to-buy-swiggy-tata-chemicals-amber-enterprises-by-ganesh-dongre-of-anand-rathi-targets-stoploss-11795312924053.html"
     },
     {
-      "id": "bp-10",
+      "id": "bp-7",
       "symbol": "3] AMBER ENTERPRISES",
       "name": "3] Amber Enterprises",
       "advisor": "Anand Rathi",
@@ -561,7 +507,7 @@
       "link": "https://www.livemint.com/market/stock-market-news/top-3-stocks-to-buy-swiggy-tata-chemicals-amber-enterprises-by-ganesh-dongre-of-anand-rathi-targets-stoploss-11795312924053.html"
     },
     {
-      "id": "bp-11",
+      "id": "bp-8",
       "symbol": "1] JAMMU AND KASHMIR BANK",
       "name": "1] Jammu and Kashmir Bank",
       "advisor": "Anand Rathi",
@@ -579,7 +525,7 @@
       "link": "https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-under-rs-200-jammu-and-kashmir-bank-canara-bank-bank-of-india-by-mehul-kothari-of-anand-rathi-11795191036501.html"
     },
     {
-      "id": "bp-12",
+      "id": "bp-9",
       "symbol": "2] CANARA BANK",
       "name": "2] Canara Bank",
       "advisor": "Anand Rathi",
@@ -597,7 +543,7 @@
       "link": "https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-under-rs-200-jammu-and-kashmir-bank-canara-bank-bank-of-india-by-mehul-kothari-of-anand-rathi-11795191036501.html"
     },
     {
-      "id": "bp-13",
+      "id": "bp-10",
       "symbol": "3] BANK OF INDIA",
       "name": "3] Bank of India",
       "advisor": "Anand Rathi",
@@ -615,7 +561,7 @@
       "link": "https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-under-rs-200-jammu-and-kashmir-bank-canara-bank-bank-of-india-by-mehul-kothari-of-anand-rathi-11795191036501.html"
     },
     {
-      "id": "bp-29",
+      "id": "bp-26",
       "symbol": "GMR AIRPORTS",
       "name": "GMR Airports",
       "advisor": "HDFC Securities",
@@ -633,7 +579,7 @@
       "link": "https://www.livemint.com/market/stock-market-news/gmr-airports-iifl-finance-shares-top-2-stocks-to-buy-in-near-term-check-target-price-stop-loss-by-nagaraj-shetti-11795014291243.html"
     },
     {
-      "id": "bp-30",
+      "id": "bp-27",
       "symbol": "IIFL FINANCE",
       "name": "IIFL Finance",
       "advisor": "HDFC Securities",
