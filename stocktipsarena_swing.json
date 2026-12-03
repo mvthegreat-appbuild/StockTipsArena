@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-03T05:03:39.829762+00:00",
-  "total": 22,
+  "updated": "2026-12-03T07:29:16.847830+00:00",
+  "total": 25,
   "trades": [
     {
-      "id": "bp-22",
+      "id": "bp-25",
       "symbol": "SENORES PHARMACEUTICALS",
       "name": "Senores Pharmaceuticals",
       "advisor": "Choice Broking",
@@ -198,7 +198,7 @@
       "cmp": null,
       "status": "active",
       "note": "",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/tech-picks-infosys-360-one-among-5-stocks-to-buy-for-up-to-35-returns-in-short-term/slideshow/136284447.cms?from=mdr"
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/tech-picks-infosys-360-one-among-5-stocks-to-buy-for-up-to-35-returns-in-short-term/affle/slideshow/136284407.cms?from=mdr"
     },
     {
       "id": "bp-15",
@@ -216,7 +216,7 @@
       "cmp": null,
       "status": "active",
       "note": "",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/tech-picks-infosys-360-one-among-5-stocks-to-buy-for-up-to-35-returns-in-short-term/slideshow/136284447.cms?from=mdr"
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/tech-picks-infosys-360-one-among-5-stocks-to-buy-for-up-to-35-returns-in-short-term/affle/slideshow/136284407.cms?from=mdr"
     },
     {
       "id": "bp-16",
@@ -234,7 +234,7 @@
       "cmp": null,
       "status": "active",
       "note": "",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/tech-picks-infosys-360-one-among-5-stocks-to-buy-for-up-to-35-returns-in-short-term/slideshow/136284447.cms?from=mdr"
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/tech-picks-infosys-360-one-among-5-stocks-to-buy-for-up-to-35-returns-in-short-term/affle/slideshow/136284407.cms?from=mdr"
     },
     {
       "id": "bp-17",
@@ -252,7 +252,7 @@
       "cmp": null,
       "status": "active",
       "note": "",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/tech-picks-infosys-360-one-among-5-stocks-to-buy-for-up-to-35-returns-in-short-term/slideshow/136284447.cms?from=mdr"
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/tech-picks-infosys-360-one-among-5-stocks-to-buy-for-up-to-35-returns-in-short-term/affle/slideshow/136284407.cms?from=mdr"
     },
     {
       "id": "bp-18",
@@ -270,7 +270,7 @@
       "cmp": null,
       "status": "active",
       "note": "",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/tech-picks-infosys-360-one-among-5-stocks-to-buy-for-up-to-35-returns-in-short-term/slideshow/136284447.cms?from=mdr"
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/tech-picks-infosys-360-one-among-5-stocks-to-buy-for-up-to-35-returns-in-short-term/affle/slideshow/136284407.cms?from=mdr"
     },
     {
       "id": "bp-4",
@@ -289,6 +289,60 @@
       "status": "active",
       "note": "",
       "link": "https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-pnb-cipla-aditya-birla-real-estate-shares-by-ganesh-dongre-of-anand-rathi-targets-stoploss-11795927770126.html"
+    },
+    {
+      "id": "bp-19",
+      "symbol": "HAL",
+      "name": "HAL",
+      "advisor": "Motilal Oswal",
+      "source": "livemint.com",
+      "side": "BUY",
+      "horizon": "Short term",
+      "date": "29 Nov 2026",
+      "sortdate": "2026-11-29",
+      "entry": 5074.0,
+      "sl": 4920.0,
+      "target": 5350.0,
+      "cmp": null,
+      "status": "active",
+      "note": "",
+      "link": "https://www.livemint.com/market/stock-market-news/hal-glenmark-navin-fluorine-shares-top-3-stocks-to-buy-on-30-nov-check-expected-returns-stop-loss-target-price-11795923196432.html"
+    },
+    {
+      "id": "bp-20",
+      "symbol": "GLENMARK",
+      "name": "Glenmark",
+      "advisor": "Motilal Oswal",
+      "source": "livemint.com",
+      "side": "BUY",
+      "horizon": "Short term",
+      "date": "29 Nov 2026",
+      "sortdate": "2026-11-29",
+      "entry": 2834.0,
+      "sl": 2750.0,
+      "target": 3000.0,
+      "cmp": null,
+      "status": "active",
+      "note": "",
+      "link": "https://www.livemint.com/market/stock-market-news/hal-glenmark-navin-fluorine-shares-top-3-stocks-to-buy-on-30-nov-check-expected-returns-stop-loss-target-price-11795923196432.html"
+    },
+    {
+      "id": "bp-21",
+      "symbol": "NAVIN FLUORINE",
+      "name": "Navin Fluorine",
+      "advisor": "Motilal Oswal",
+      "source": "livemint.com",
+      "side": "BUY",
+      "horizon": "Short term",
+      "date": "29 Nov 2026",
+      "sortdate": "2026-11-29",
+      "entry": 10457.0,
+      "sl": 10150.0,
+      "target": 11000.0,
+      "cmp": null,
+      "status": "active",
+      "note": "",
+      "link": "https://www.livemint.com/market/stock-market-news/hal-glenmark-navin-fluorine-shares-top-3-stocks-to-buy-on-30-nov-check-expected-returns-stop-loss-target-price-11795923196432.html"
     },
     {
       "id": "bp-5",
@@ -345,7 +399,7 @@
       "link": "https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-under-rs-200-ncc-geojit-financial-patel-engineering-shares-by-mehul-kothari-of-anand-rathi-11795777963069.html"
     },
     {
-      "id": "bp-19",
+      "id": "bp-22",
       "symbol": "HE HAS ALSO RECOMMENDED A",
       "name": "He has also recommended a",
       "advisor": "Motilal Oswal",
@@ -363,7 +417,7 @@
       "link": "https://www.livemint.com/market/stock-market-news/persistent-systems-ather-energy-shares-top-2-stocks-to-buy-on-25-nov-check-expected-returns-stop-loss-target-price-11795486721247.html"
     },
     {
-      "id": "bp-20",
+      "id": "bp-23",
       "symbol": "GMR AIRPORTS",
       "name": "GMR Airports",
       "advisor": "HDFC Securities",
@@ -381,7 +435,7 @@
       "link": "https://www.livemint.com/market/stock-market-news/gmr-airports-iifl-finance-shares-top-2-stocks-to-buy-in-near-term-check-target-price-stop-loss-by-nagaraj-shetti-11795014291243.html"
     },
     {
-      "id": "bp-21",
+      "id": "bp-24",
       "symbol": "IIFL FINANCE",
       "name": "IIFL Finance",
       "advisor": "HDFC Securities",
