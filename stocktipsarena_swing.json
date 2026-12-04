@@ -1,9 +1,63 @@
 {
-  "updated": "2026-12-04T04:12:20.219374+00:00",
-  "total": 29,
+  "updated": "2026-12-04T05:56:34.921414+00:00",
+  "total": 24,
   "trades": [
     {
-      "id": "bp-27",
+      "id": "bp-8",
+      "symbol": "AUROBINDO PHARMA",
+      "name": "Aurobindo Pharma",
+      "advisor": "Motilal Oswal",
+      "source": "timesofindia.indiatimes.com",
+      "side": "BUY",
+      "horizon": "Short term",
+      "date": "04 Dec 2026",
+      "sortdate": "2026-12-04",
+      "entry": 1878.0,
+      "sl": 1790.0,
+      "target": 1975.0,
+      "cmp": null,
+      "status": "active",
+      "note": "",
+      "link": "https://timesofindia.indiatimes.com/business/india-business/top-stock-recommendations-for-december-04-2026-aurobindo-pharma-max-healthcare-institute-motilal-oswal-financial-services-stocks-to-buy-today/articleshow/136439801.cms"
+    },
+    {
+      "id": "bp-9",
+      "symbol": "MAX HEALTHCARE INSTITUTE",
+      "name": "Max Healthcare Institute",
+      "advisor": "Motilal Oswal",
+      "source": "timesofindia.indiatimes.com",
+      "side": "BUY",
+      "horizon": "Short term",
+      "date": "04 Dec 2026",
+      "sortdate": "2026-12-04",
+      "entry": 1110.0,
+      "sl": 1034.0,
+      "target": 1220.0,
+      "cmp": null,
+      "status": "active",
+      "note": "",
+      "link": "https://timesofindia.indiatimes.com/business/india-business/top-stock-recommendations-for-december-04-2026-aurobindo-pharma-max-healthcare-institute-motilal-oswal-financial-services-stocks-to-buy-today/articleshow/136439801.cms"
+    },
+    {
+      "id": "bp-10",
+      "symbol": "MOTILAL OSWAL FINANCIAL SERVICES",
+      "name": "Motilal Oswal Financial Services",
+      "advisor": "Motilal Oswal",
+      "source": "timesofindia.indiatimes.com",
+      "side": "BUY",
+      "horizon": "Short term",
+      "date": "04 Dec 2026",
+      "sortdate": "2026-12-04",
+      "entry": 1248.0,
+      "sl": 1204.0,
+      "target": 1325.0,
+      "cmp": null,
+      "status": "active",
+      "note": "",
+      "link": "https://timesofindia.indiatimes.com/business/india-business/top-stock-recommendations-for-december-04-2026-aurobindo-pharma-max-healthcare-institute-motilal-oswal-financial-services-stocks-to-buy-today/articleshow/136439801.cms"
+    },
+    {
+      "id": "bp-22",
       "symbol": "TRENT",
       "name": "Trent",
       "advisor": "Angel One",
@@ -21,7 +75,7 @@
       "link": "https://www.businesstoday.in/markets/trending-stocks/story/trent-biocon-uno-minda-top-stocks-to-trade-check-key-levels-target-price-stop-loss-571166-2026-12-04"
     },
     {
-      "id": "bp-28",
+      "id": "bp-23",
       "symbol": "DIPESH SARAOGI HAS A",
       "name": "Dipesh Saraogi has a",
       "advisor": "Choice Broking",
@@ -39,7 +93,7 @@
       "link": "https://www.news9live.com/business/markets/three-promising-stocks-with-buy-signal-brokerage-recommends-target-price-and-stop-loss-3030152"
     },
     {
-      "id": "bp-29",
+      "id": "bp-24",
       "symbol": "SENORES PHARMACEUTICALS",
       "name": "Senores Pharmaceuticals",
       "advisor": "Choice Broking",
@@ -111,61 +165,7 @@
       "link": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-jio-infosys-ntpc-3-technical-picks-by-ventura-for-up-to-21-gains-check-targets-stop-loss-11796197367233.html"
     },
     {
-      "id": "bp-13",
-      "symbol": "IPCA LAB",
-      "name": "Ipca Lab",
-      "advisor": "Motilal Oswal",
-      "source": "economictimes.indiatimes.com",
-      "side": "BUY",
-      "horizon": "Short term",
-      "date": "02 Dec 2026",
-      "sortdate": "2026-12-02",
-      "entry": 1820.0,
-      "sl": 1730.0,
-      "target": 2000.0,
-      "cmp": null,
-      "status": "active",
-      "note": "",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-trent-among-3-stocks-to-buy-on-thursday-for-healthy-returns/buy-ipca-lab-at-rs-1820-stop-loss-rs-1730-target-rs-2000/slideshow/136382472.cms?from=mdr"
-    },
-    {
-      "id": "bp-14",
-      "symbol": "TRENT",
-      "name": "Trent",
-      "advisor": "Motilal Oswal",
-      "source": "economictimes.indiatimes.com",
-      "side": "BUY",
-      "horizon": "Short term",
-      "date": "02 Dec 2026",
-      "sortdate": "2026-12-02",
-      "entry": 3450.0,
-      "sl": 3285.0,
-      "target": 3800.0,
-      "cmp": null,
-      "status": "active",
-      "note": "",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-trent-among-3-stocks-to-buy-on-thursday-for-healthy-returns/buy-ipca-lab-at-rs-1820-stop-loss-rs-1730-target-rs-2000/slideshow/136382472.cms?from=mdr"
-    },
-    {
-      "id": "bp-15",
-      "symbol": "VMART",
-      "name": "VMart",
-      "advisor": "Motilal Oswal",
-      "source": "economictimes.indiatimes.com",
-      "side": "BUY",
-      "horizon": "Short term",
-      "date": "02 Dec 2026",
-      "sortdate": "2026-12-02",
-      "entry": 816.0,
-      "sl": 780.0,
-      "target": 900.0,
-      "cmp": null,
-      "status": "active",
-      "note": "",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-trent-among-3-stocks-to-buy-on-thursday-for-healthy-returns/buy-ipca-lab-at-rs-1820-stop-loss-rs-1730-target-rs-2000/slideshow/136382472.cms?from=mdr"
-    },
-    {
-      "id": "bp-16",
+      "id": "bp-11",
       "symbol": "DIVIS LABORATORIES",
       "name": "Divis Laboratories",
       "advisor": "Motilal Oswal",
@@ -183,7 +183,7 @@
       "link": "https://www.livemint.com/market/stock-market-news/divis-lab-icici-bk-oberoi-realty-shares-top-3-stocks-to-buy-on-1-dec-check-expected-returns-stop-loss-target-price-11796086488835.html"
     },
     {
-      "id": "bp-17",
+      "id": "bp-12",
       "symbol": "ICICI BANK",
       "name": "ICICI Bank",
       "advisor": "Motilal Oswal",
@@ -201,7 +201,7 @@
       "link": "https://www.livemint.com/market/stock-market-news/divis-lab-icici-bk-oberoi-realty-shares-top-3-stocks-to-buy-on-1-dec-check-expected-returns-stop-loss-target-price-11796086488835.html"
     },
     {
-      "id": "bp-18",
+      "id": "bp-13",
       "symbol": "OBEROI REALTY",
       "name": "Oberoi Realty",
       "advisor": "Motilal Oswal",
@@ -219,7 +219,7 @@
       "link": "https://www.livemint.com/market/stock-market-news/divis-lab-icici-bk-oberoi-realty-shares-top-3-stocks-to-buy-on-1-dec-check-expected-returns-stop-loss-target-price-11796086488835.html"
     },
     {
-      "id": "bp-19",
+      "id": "bp-14",
       "symbol": "360 ONE",
       "name": "360 One",
       "advisor": "Motilal Oswal",
@@ -237,7 +237,7 @@
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/tech-picks-infosys-360-one-among-5-stocks-to-buy-for-up-to-35-returns-in-short-term/affle/slideshow/136284407.cms?from=mdr"
     },
     {
-      "id": "bp-20",
+      "id": "bp-15",
       "symbol": "AFFLE",
       "name": "Affle",
       "advisor": "Motilal Oswal",
@@ -255,7 +255,7 @@
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/tech-picks-infosys-360-one-among-5-stocks-to-buy-for-up-to-35-returns-in-short-term/affle/slideshow/136284407.cms?from=mdr"
     },
     {
-      "id": "bp-21",
+      "id": "bp-16",
       "symbol": "ZEN TECHNOLOGIES",
       "name": "Zen Technologies",
       "advisor": "Motilal Oswal",
@@ -273,7 +273,7 @@
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/tech-picks-infosys-360-one-among-5-stocks-to-buy-for-up-to-35-returns-in-short-term/affle/slideshow/136284407.cms?from=mdr"
     },
     {
-      "id": "bp-22",
+      "id": "bp-17",
       "symbol": "INFOSYS",
       "name": "Infosys",
       "advisor": "Motilal Oswal",
@@ -291,7 +291,7 @@
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/tech-picks-infosys-360-one-among-5-stocks-to-buy-for-up-to-35-returns-in-short-term/affle/slideshow/136284407.cms?from=mdr"
     },
     {
-      "id": "bp-23",
+      "id": "bp-18",
       "symbol": "BHARTI AIRTEL",
       "name": "Bharti Airtel",
       "advisor": "Motilal Oswal",
@@ -381,97 +381,7 @@
       "link": "https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-under-rs-200-ncc-geojit-financial-patel-engineering-shares-by-mehul-kothari-of-anand-rathi-11795777963069.html"
     },
     {
-      "id": "bp-8",
-      "symbol": "KANSAI NEROLAC",
-      "name": "Kansai Nerolac",
-      "advisor": "Motilal Oswal",
-      "source": "economictimes.indiatimes.com",
-      "side": "BUY",
-      "horizon": "Short term",
-      "date": "26 Nov 2026",
-      "sortdate": "2026-11-26",
-      "entry": 202.0,
-      "sl": 192.0,
-      "target": 225.0,
-      "cmp": null,
-      "status": "active",
-      "note": "",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-tech-mahindra-angel-one-among-5-stock-recommendations-for-friday/trading-guide/slideshow/136196068.cms?from=mdr"
-    },
-    {
-      "id": "bp-9",
-      "symbol": "TATA CONSUMER",
-      "name": "Tata Consumer",
-      "advisor": "Motilal Oswal",
-      "source": "economictimes.indiatimes.com",
-      "side": "BUY",
-      "horizon": "Short term",
-      "date": "26 Nov 2026",
-      "sortdate": "2026-11-26",
-      "entry": 1186.0,
-      "sl": 1130.0,
-      "target": 1300.0,
-      "cmp": null,
-      "status": "active",
-      "note": "",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-tech-mahindra-angel-one-among-5-stock-recommendations-for-friday/trading-guide/slideshow/136196068.cms?from=mdr"
-    },
-    {
-      "id": "bp-10",
-      "symbol": "AGARWAL EYE",
-      "name": "Agarwal Eye",
-      "advisor": "Motilal Oswal",
-      "source": "economictimes.indiatimes.com",
-      "side": "BUY",
-      "horizon": "Short term",
-      "date": "26 Nov 2026",
-      "sortdate": "2026-11-26",
-      "entry": 576.0,
-      "sl": 545.0,
-      "target": 630.0,
-      "cmp": null,
-      "status": "active",
-      "note": "",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-tech-mahindra-angel-one-among-5-stock-recommendations-for-friday/trading-guide/slideshow/136196068.cms?from=mdr"
-    },
-    {
-      "id": "bp-11",
-      "symbol": "TECH MAHINDRA",
-      "name": "Tech Mahindra",
-      "advisor": "Motilal Oswal",
-      "source": "economictimes.indiatimes.com",
-      "side": "BUY",
-      "horizon": "Short term",
-      "date": "26 Nov 2026",
-      "sortdate": "2026-11-26",
-      "entry": 1850.0,
-      "sl": 1776.0,
-      "target": 2000.0,
-      "cmp": null,
-      "status": "active",
-      "note": "",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-tech-mahindra-angel-one-among-5-stock-recommendations-for-friday/trading-guide/slideshow/136196068.cms?from=mdr"
-    },
-    {
-      "id": "bp-12",
-      "symbol": "ANGEL ONE",
-      "name": "Angel One",
-      "advisor": "Motilal Oswal",
-      "source": "economictimes.indiatimes.com",
-      "side": "BUY",
-      "horizon": "Short term",
-      "date": "26 Nov 2026",
-      "sortdate": "2026-11-26",
-      "entry": 355.0,
-      "sl": 341.0,
-      "target": 385.0,
-      "cmp": null,
-      "status": "active",
-      "note": "",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-tech-mahindra-angel-one-among-5-stock-recommendations-for-friday/trading-guide/slideshow/136196068.cms?from=mdr"
-    },
-    {
-      "id": "bp-24",
+      "id": "bp-19",
       "symbol": "1] IDFC FIRST BANK",
       "name": "1] IDFC First Bank",
       "advisor": "Choice Broking",
@@ -489,7 +399,7 @@
       "link": "https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-under-rs-100-idfc-first-bank-jayaswal-neco-industries-sagility-by-sumeet-bagadia-targets-sl-11795278599364.html"
     },
     {
-      "id": "bp-25",
+      "id": "bp-20",
       "symbol": "2] JAYASWAL NECO INDUSTRIES",
       "name": "2] Jayaswal Neco Industries",
       "advisor": "Choice Broking",
@@ -507,7 +417,7 @@
       "link": "https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-under-rs-100-idfc-first-bank-jayaswal-neco-industries-sagility-by-sumeet-bagadia-targets-sl-11795278599364.html"
     },
     {
-      "id": "bp-26",
+      "id": "bp-21",
       "symbol": "3] SAGILITY",
       "name": "3] Sagility",
       "advisor": "Choice Broking",
