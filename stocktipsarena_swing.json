@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-08T03:57:07.756780+00:00",
-  "total": 24,
+  "updated": "2026-12-08T05:00:44.758482+00:00",
+  "total": 25,
   "trades": [
     {
       "id": "bp-7",
@@ -91,6 +91,24 @@
       "status": "active",
       "note": "",
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/tech-picks-tata-motors-cohance-among-5-stocks-to-buy-for-up-to-20-returns-in-short-term/slideshow/136517642.cms"
+    },
+    {
+      "id": "bp-24",
+      "symbol": "COFORGE",
+      "name": "Coforge",
+      "advisor": "Brokerage",
+      "source": "businesstoday.in",
+      "side": "BUY",
+      "horizon": "Short term",
+      "date": "07 Dec 2026",
+      "sortdate": "2026-12-07",
+      "entry": 1900.0,
+      "sl": 1930.0,
+      "target": 2370.0,
+      "cmp": null,
+      "status": "active",
+      "note": "",
+      "link": "https://www.businesstoday.in/markets/trending-stocks/story/coforge-kfin-tech-blue-star-oberoi-realty-top-picks-for-short-term-gains-check-targets-571637-2026-12-07"
     },
     {
       "id": "bp-1",
@@ -363,7 +381,7 @@
       "link": "https://timesofindia.indiatimes.com/business/india-business/top-stock-recommendations-for-december-04-2026-aurobindo-pharma-max-healthcare-institute-motilal-oswal-financial-services-stocks-to-buy-today/articleshow/136439801.cms"
     },
     {
-      "id": "bp-24",
+      "id": "bp-25",
       "symbol": "TRENT",
       "name": "Trent",
       "advisor": "Angel One",
