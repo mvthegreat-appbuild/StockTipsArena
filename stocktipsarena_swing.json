@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-08T06:00:07.655894+00:00",
-  "total": 25,
+  "updated": "2026-12-08T07:07:35.201240+00:00",
+  "total": 21,
   "trades": [
     {
       "id": "bp-7",
@@ -91,24 +91,6 @@
       "status": "active",
       "note": "",
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/tech-picks-tata-motors-cohance-among-5-stocks-to-buy-for-up-to-20-returns-in-short-term/slideshow/136517642.cms"
-    },
-    {
-      "id": "bp-24",
-      "symbol": "COFORGE",
-      "name": "Coforge",
-      "advisor": "Brokerage",
-      "source": "businesstoday.in",
-      "side": "BUY",
-      "horizon": "Short term",
-      "date": "07 Dec 2026",
-      "sortdate": "2026-12-07",
-      "entry": 1900.0,
-      "sl": 1930.0,
-      "target": 2370.0,
-      "cmp": null,
-      "status": "active",
-      "note": "",
-      "link": "https://www.businesstoday.in/markets/trending-stocks/story/coforge-kfin-tech-blue-star-oberoi-realty-top-picks-for-short-term-gains-check-targets-571637-2026-12-07"
     },
     {
       "id": "bp-1",
@@ -381,7 +363,7 @@
       "link": "https://timesofindia.indiatimes.com/business/india-business/top-stock-recommendations-for-december-04-2026-aurobindo-pharma-max-healthcare-institute-motilal-oswal-financial-services-stocks-to-buy-today/articleshow/136439801.cms"
     },
     {
-      "id": "bp-25",
+      "id": "bp-21",
       "symbol": "TRENT",
       "name": "Trent",
       "advisor": "Angel One",
@@ -397,60 +379,6 @@
       "status": "active",
       "note": "",
       "link": "https://www.businesstoday.in/markets/trending-stocks/story/trent-biocon-uno-minda-top-stocks-to-trade-check-key-levels-target-price-stop-loss-571166-2026-12-04"
-    },
-    {
-      "id": "bp-21",
-      "symbol": "DIVIS LABORATORIES",
-      "name": "Divis Laboratories",
-      "advisor": "Motilal Oswal",
-      "source": "livemint.com",
-      "side": "BUY",
-      "horizon": "Short term",
-      "date": "01 Dec 2026",
-      "sortdate": "2026-12-01",
-      "entry": 12159.0,
-      "sl": 11800.0,
-      "target": 12700.0,
-      "cmp": null,
-      "status": "active",
-      "note": "",
-      "link": "https://www.livemint.com/market/stock-market-news/divis-lab-icici-bk-oberoi-realty-shares-top-3-stocks-to-buy-on-1-dec-check-expected-returns-stop-loss-target-price-11796086488835.html"
-    },
-    {
-      "id": "bp-22",
-      "symbol": "ICICI BANK",
-      "name": "ICICI Bank",
-      "advisor": "Motilal Oswal",
-      "source": "livemint.com",
-      "side": "BUY",
-      "horizon": "Short term",
-      "date": "01 Dec 2026",
-      "sortdate": "2026-12-01",
-      "entry": 1685.0,
-      "sl": 1630.0,
-      "target": 1780.0,
-      "cmp": null,
-      "status": "active",
-      "note": "",
-      "link": "https://www.livemint.com/market/stock-market-news/divis-lab-icici-bk-oberoi-realty-shares-top-3-stocks-to-buy-on-1-dec-check-expected-returns-stop-loss-target-price-11796086488835.html"
-    },
-    {
-      "id": "bp-23",
-      "symbol": "OBEROI REALTY",
-      "name": "Oberoi Realty",
-      "advisor": "Motilal Oswal",
-      "source": "livemint.com",
-      "side": "BUY",
-      "horizon": "Short term",
-      "date": "01 Dec 2026",
-      "sortdate": "2026-12-01",
-      "entry": 1985.0,
-      "sl": 1925.0,
-      "target": 2100.0,
-      "cmp": null,
-      "status": "active",
-      "note": "",
-      "link": "https://www.livemint.com/market/stock-market-news/divis-lab-icici-bk-oberoi-realty-shares-top-3-stocks-to-buy-on-1-dec-check-expected-returns-stop-loss-target-price-11796086488835.html"
     }
   ]
 }
