@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-07T11:05:39.265851+00:00",
-  "total": 22,
+  "updated": "2026-12-08T03:57:07.756780+00:00",
+  "total": 24,
   "trades": [
     {
-      "id": "bp-4",
+      "id": "bp-7",
       "symbol": "BDL",
       "name": "BDL",
       "advisor": "Motilal Oswal",
@@ -21,7 +21,7 @@
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/tech-picks-tata-motors-cohance-among-5-stocks-to-buy-for-up-to-20-returns-in-short-term/slideshow/136517642.cms"
     },
     {
-      "id": "bp-5",
+      "id": "bp-8",
       "symbol": "COHANCE LIFESCIENCES",
       "name": "Cohance Lifesciences",
       "advisor": "Motilal Oswal",
@@ -39,7 +39,7 @@
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/tech-picks-tata-motors-cohance-among-5-stocks-to-buy-for-up-to-20-returns-in-short-term/slideshow/136517642.cms"
     },
     {
-      "id": "bp-6",
+      "id": "bp-9",
       "symbol": "ZENSAR TECH",
       "name": "Zensar Tech",
       "advisor": "Motilal Oswal",
@@ -57,7 +57,7 @@
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/tech-picks-tata-motors-cohance-among-5-stocks-to-buy-for-up-to-20-returns-in-short-term/slideshow/136517642.cms"
     },
     {
-      "id": "bp-7",
+      "id": "bp-10",
       "symbol": "AXIS BANK",
       "name": "Axis Bank",
       "advisor": "Motilal Oswal",
@@ -75,7 +75,7 @@
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/tech-picks-tata-motors-cohance-among-5-stocks-to-buy-for-up-to-20-returns-in-short-term/slideshow/136517642.cms"
     },
     {
-      "id": "bp-8",
+      "id": "bp-11",
       "symbol": "TATA MOTORS CV",
       "name": "Tata Motors CV",
       "advisor": "Motilal Oswal",
@@ -93,25 +93,61 @@
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/tech-picks-tata-motors-cohance-among-5-stocks-to-buy-for-up-to-20-returns-in-short-term/slideshow/136517642.cms"
     },
     {
-      "id": "bp-21",
-      "symbol": "COFORGE",
-      "name": "Coforge",
-      "advisor": "Brokerage",
-      "source": "businesstoday.in",
+      "id": "bp-1",
+      "symbol": "1] HAVELLS INDIA",
+      "name": "1] Havells India",
+      "advisor": "Anand Rathi",
+      "source": "livemint.com",
       "side": "BUY",
       "horizon": "Short term",
-      "date": "07 Dec 2026",
-      "sortdate": "2026-12-07",
-      "entry": 1900.0,
-      "sl": 1930.0,
-      "target": 2370.0,
+      "date": "06 Dec 2026",
+      "sortdate": "2026-12-06",
+      "entry": 1125.0,
+      "sl": 1080.0,
+      "target": 1200.0,
       "cmp": null,
       "status": "active",
       "note": "",
-      "link": "https://www.businesstoday.in/markets/trending-stocks/story/coforge-kfin-tech-blue-star-oberoi-realty-top-picks-for-short-term-gains-check-targets-571637-2026-12-07"
+      "link": "https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-ganesh-dongre-of-anand-rathi-recommends-havells-india-dlf-hdfc-bank-shares-target-stoploss-11796546091530.html"
     },
     {
-      "id": "bp-9",
+      "id": "bp-2",
+      "symbol": "2] DLF",
+      "name": "2] DLF",
+      "advisor": "Anand Rathi",
+      "source": "livemint.com",
+      "side": "BUY",
+      "horizon": "Short term",
+      "date": "06 Dec 2026",
+      "sortdate": "2026-12-06",
+      "entry": 795.0,
+      "sl": 775.0,
+      "target": 925.0,
+      "cmp": null,
+      "status": "active",
+      "note": "",
+      "link": "https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-ganesh-dongre-of-anand-rathi-recommends-havells-india-dlf-hdfc-bank-shares-target-stoploss-11796546091530.html"
+    },
+    {
+      "id": "bp-3",
+      "symbol": "3] HDFC BANK",
+      "name": "3] HDFC Bank",
+      "advisor": "Anand Rathi",
+      "source": "livemint.com",
+      "side": "BUY",
+      "horizon": "Short term",
+      "date": "06 Dec 2026",
+      "sortdate": "2026-12-06",
+      "entry": 862.0,
+      "sl": 845.0,
+      "target": 900.0,
+      "cmp": null,
+      "status": "active",
+      "note": "",
+      "link": "https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-ganesh-dongre-of-anand-rathi-recommends-havells-india-dlf-hdfc-bank-shares-target-stoploss-11796546091530.html"
+    },
+    {
+      "id": "bp-12",
       "symbol": "1] SAGILITY",
       "name": "1] Sagility",
       "advisor": "Choice Broking",
@@ -129,7 +165,7 @@
       "link": "https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-under-rs-100-sagility-websol-energy-lloyds-engineering-by-sumeet-bagadia-target-stoploss-11796478846950.html"
     },
     {
-      "id": "bp-10",
+      "id": "bp-13",
       "symbol": "2] WEBSOL ENERGY",
       "name": "2] Websol Energy",
       "advisor": "Choice Broking",
@@ -147,7 +183,7 @@
       "link": "https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-under-rs-100-sagility-websol-energy-lloyds-engineering-by-sumeet-bagadia-target-stoploss-11796478846950.html"
     },
     {
-      "id": "bp-11",
+      "id": "bp-14",
       "symbol": "3] LLOYDS ENGINEERING",
       "name": "3] Lloyds Engineering",
       "advisor": "Choice Broking",
@@ -165,7 +201,7 @@
       "link": "https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-under-rs-100-sagility-websol-energy-lloyds-engineering-by-sumeet-bagadia-target-stoploss-11796478846950.html"
     },
     {
-      "id": "bp-1",
+      "id": "bp-4",
       "symbol": "1] ADANI POWER",
       "name": "1] Adani Power",
       "advisor": "Anand Rathi",
@@ -183,7 +219,7 @@
       "link": "https://www.livemint.com/market/stock-market-news/adani-power-irfc-castrol-india-mehul-kothari-of-anand-rathi-recommends-three-stocks-to-buy-under-rs-200-target-sl-11796457138211.html"
     },
     {
-      "id": "bp-2",
+      "id": "bp-5",
       "symbol": "2] IRFC",
       "name": "2] IRFC",
       "advisor": "Anand Rathi",
@@ -201,7 +237,7 @@
       "link": "https://www.livemint.com/market/stock-market-news/adani-power-irfc-castrol-india-mehul-kothari-of-anand-rathi-recommends-three-stocks-to-buy-under-rs-200-target-sl-11796457138211.html"
     },
     {
-      "id": "bp-3",
+      "id": "bp-6",
       "symbol": "3] CASTROL INDIA",
       "name": "3] Castrol India",
       "advisor": "Anand Rathi",
@@ -219,7 +255,7 @@
       "link": "https://www.livemint.com/market/stock-market-news/adani-power-irfc-castrol-india-mehul-kothari-of-anand-rathi-recommends-three-stocks-to-buy-under-rs-200-target-sl-11796457138211.html"
     },
     {
-      "id": "bp-12",
+      "id": "bp-15",
       "symbol": "1] TCS",
       "name": "1] TCS",
       "advisor": "Choice Broking",
@@ -237,7 +273,7 @@
       "link": "https://www.livemint.com/market/stock-market-news/best-stocks-to-buy-tcs-axis-bank-hindustan-unilever-by-sumeet-bagadia-target-stop-loss-nifty-bank-nifty-outlook/amp-11796468577645.html"
     },
     {
-      "id": "bp-13",
+      "id": "bp-16",
       "symbol": "2] AXIS BANK",
       "name": "2] Axis Bank",
       "advisor": "Choice Broking",
@@ -255,7 +291,7 @@
       "link": "https://www.livemint.com/market/stock-market-news/best-stocks-to-buy-tcs-axis-bank-hindustan-unilever-by-sumeet-bagadia-target-stop-loss-nifty-bank-nifty-outlook/amp-11796468577645.html"
     },
     {
-      "id": "bp-14",
+      "id": "bp-17",
       "symbol": "3] HINDUSTAN UNILEVER",
       "name": "3] Hindustan Unilever",
       "advisor": "Choice Broking",
@@ -273,7 +309,7 @@
       "link": "https://www.livemint.com/market/stock-market-news/best-stocks-to-buy-tcs-axis-bank-hindustan-unilever-by-sumeet-bagadia-target-stop-loss-nifty-bank-nifty-outlook/amp-11796468577645.html"
     },
     {
-      "id": "bp-15",
+      "id": "bp-18",
       "symbol": "AUROBINDO PHARMA",
       "name": "Aurobindo Pharma",
       "advisor": "Motilal Oswal",
@@ -291,7 +327,7 @@
       "link": "https://timesofindia.indiatimes.com/business/india-business/top-stock-recommendations-for-december-04-2026-aurobindo-pharma-max-healthcare-institute-motilal-oswal-financial-services-stocks-to-buy-today/articleshow/136439801.cms"
     },
     {
-      "id": "bp-16",
+      "id": "bp-19",
       "symbol": "MAX HEALTHCARE INSTITUTE",
       "name": "Max Healthcare Institute",
       "advisor": "Motilal Oswal",
@@ -309,7 +345,7 @@
       "link": "https://timesofindia.indiatimes.com/business/india-business/top-stock-recommendations-for-december-04-2026-aurobindo-pharma-max-healthcare-institute-motilal-oswal-financial-services-stocks-to-buy-today/articleshow/136439801.cms"
     },
     {
-      "id": "bp-17",
+      "id": "bp-20",
       "symbol": "MOTILAL OSWAL FINANCIAL SERVICES",
       "name": "Motilal Oswal Financial Services",
       "advisor": "Motilal Oswal",
@@ -327,7 +363,7 @@
       "link": "https://timesofindia.indiatimes.com/business/india-business/top-stock-recommendations-for-december-04-2026-aurobindo-pharma-max-healthcare-institute-motilal-oswal-financial-services-stocks-to-buy-today/articleshow/136439801.cms"
     },
     {
-      "id": "bp-22",
+      "id": "bp-24",
       "symbol": "TRENT",
       "name": "Trent",
       "advisor": "Angel One",
@@ -345,7 +381,7 @@
       "link": "https://www.businesstoday.in/markets/trending-stocks/story/trent-biocon-uno-minda-top-stocks-to-trade-check-key-levels-target-price-stop-loss-571166-2026-12-04"
     },
     {
-      "id": "bp-18",
+      "id": "bp-21",
       "symbol": "DIVIS LABORATORIES",
       "name": "Divis Laboratories",
       "advisor": "Motilal Oswal",
@@ -363,7 +399,7 @@
       "link": "https://www.livemint.com/market/stock-market-news/divis-lab-icici-bk-oberoi-realty-shares-top-3-stocks-to-buy-on-1-dec-check-expected-returns-stop-loss-target-price-11796086488835.html"
     },
     {
-      "id": "bp-19",
+      "id": "bp-22",
       "symbol": "ICICI BANK",
       "name": "ICICI Bank",
       "advisor": "Motilal Oswal",
@@ -381,7 +417,7 @@
       "link": "https://www.livemint.com/market/stock-market-news/divis-lab-icici-bk-oberoi-realty-shares-top-3-stocks-to-buy-on-1-dec-check-expected-returns-stop-loss-target-price-11796086488835.html"
     },
     {
-      "id": "bp-20",
+      "id": "bp-23",
       "symbol": "OBEROI REALTY",
       "name": "Oberoi Realty",
       "advisor": "Motilal Oswal",
