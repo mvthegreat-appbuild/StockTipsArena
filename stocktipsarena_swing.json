@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-09T06:34:42.994732+00:00",
-  "total": 19,
+  "updated": "2026-12-09T09:02:37.496300+00:00",
+  "total": 22,
   "trades": [
     {
-      "id": "bp-4",
+      "id": "bp-7",
       "symbol": "GABRIEL INDIA",
       "name": "Gabriel India",
       "advisor": "Motilal Oswal",
@@ -21,7 +21,7 @@
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-voltas-gabriel-india-among-5-stocks-to-buy-on-wednesday-for-good-returns/slideshow/136566622.cms"
     },
     {
-      "id": "bp-5",
+      "id": "bp-8",
       "symbol": "VOLTAS",
       "name": "Voltas",
       "advisor": "Motilal Oswal",
@@ -39,7 +39,7 @@
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-voltas-gabriel-india-among-5-stocks-to-buy-on-wednesday-for-good-returns/slideshow/136566622.cms"
     },
     {
-      "id": "bp-6",
+      "id": "bp-9",
       "symbol": "LTM",
       "name": "LTM",
       "advisor": "Motilal Oswal",
@@ -57,7 +57,7 @@
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-voltas-gabriel-india-among-5-stocks-to-buy-on-wednesday-for-good-returns/slideshow/136566622.cms"
     },
     {
-      "id": "bp-7",
+      "id": "bp-10",
       "symbol": "SYNGENE",
       "name": "Syngene",
       "advisor": "Motilal Oswal",
@@ -75,7 +75,7 @@
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-voltas-gabriel-india-among-5-stocks-to-buy-on-wednesday-for-good-returns/slideshow/136566622.cms"
     },
     {
-      "id": "bp-8",
+      "id": "bp-11",
       "symbol": "BANK OF INDIA",
       "name": "Bank of India",
       "advisor": "Motilal Oswal",
@@ -93,7 +93,7 @@
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-voltas-gabriel-india-among-5-stocks-to-buy-on-wednesday-for-good-returns/slideshow/136566622.cms"
     },
     {
-      "id": "bp-9",
+      "id": "bp-12",
       "symbol": "BDL",
       "name": "BDL",
       "advisor": "Motilal Oswal",
@@ -111,7 +111,7 @@
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/tech-picks-tata-motors-cohance-among-5-stocks-to-buy-for-up-to-20-returns-in-short-term/slideshow/136517642.cms"
     },
     {
-      "id": "bp-10",
+      "id": "bp-13",
       "symbol": "COHANCE LIFESCIENCES",
       "name": "Cohance Lifesciences",
       "advisor": "Motilal Oswal",
@@ -129,7 +129,7 @@
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/tech-picks-tata-motors-cohance-among-5-stocks-to-buy-for-up-to-20-returns-in-short-term/slideshow/136517642.cms"
     },
     {
-      "id": "bp-11",
+      "id": "bp-14",
       "symbol": "ZENSAR TECH",
       "name": "Zensar Tech",
       "advisor": "Motilal Oswal",
@@ -147,7 +147,7 @@
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/tech-picks-tata-motors-cohance-among-5-stocks-to-buy-for-up-to-20-returns-in-short-term/slideshow/136517642.cms"
     },
     {
-      "id": "bp-12",
+      "id": "bp-15",
       "symbol": "AXIS BANK",
       "name": "Axis Bank",
       "advisor": "Motilal Oswal",
@@ -165,7 +165,7 @@
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/tech-picks-tata-motors-cohance-among-5-stocks-to-buy-for-up-to-20-returns-in-short-term/slideshow/136517642.cms"
     },
     {
-      "id": "bp-13",
+      "id": "bp-16",
       "symbol": "TATA MOTORS CV",
       "name": "Tata Motors CV",
       "advisor": "Motilal Oswal",
@@ -198,7 +198,7 @@
       "cmp": null,
       "status": "active",
       "note": "",
-      "link": "https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-ganesh-dongre-of-anand-rathi-recommends-havells-india-dlf-hdfc-bank-shares-target-stoploss/amp-11796546091530.html"
+      "link": "https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-ganesh-dongre-of-anand-rathi-recommends-havells-india-dlf-hdfc-bank-shares-target-stoploss-11796546091530.html"
     },
     {
       "id": "bp-2",
@@ -216,7 +216,7 @@
       "cmp": null,
       "status": "active",
       "note": "",
-      "link": "https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-ganesh-dongre-of-anand-rathi-recommends-havells-india-dlf-hdfc-bank-shares-target-stoploss/amp-11796546091530.html"
+      "link": "https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-ganesh-dongre-of-anand-rathi-recommends-havells-india-dlf-hdfc-bank-shares-target-stoploss-11796546091530.html"
     },
     {
       "id": "bp-3",
@@ -234,10 +234,64 @@
       "cmp": null,
       "status": "active",
       "note": "",
-      "link": "https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-ganesh-dongre-of-anand-rathi-recommends-havells-india-dlf-hdfc-bank-shares-target-stoploss/amp-11796546091530.html"
+      "link": "https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-ganesh-dongre-of-anand-rathi-recommends-havells-india-dlf-hdfc-bank-shares-target-stoploss-11796546091530.html"
     },
     {
-      "id": "bp-14",
+      "id": "bp-4",
+      "symbol": "1] ADANI POWER",
+      "name": "1] Adani Power",
+      "advisor": "Anand Rathi",
+      "source": "livemint.com",
+      "side": "BUY",
+      "horizon": "Short term",
+      "date": "05 Dec 2026",
+      "sortdate": "2026-12-05",
+      "entry": 198.0,
+      "sl": 193.0,
+      "target": 210.0,
+      "cmp": null,
+      "status": "active",
+      "note": "",
+      "link": "https://www.livemint.com/market/stock-market-news/adani-power-irfc-castrol-india-mehul-kothari-of-anand-rathi-recommends-three-stocks-to-buy-under-rs-200-target-sl-11796457138211.html"
+    },
+    {
+      "id": "bp-5",
+      "symbol": "2] IRFC",
+      "name": "2] IRFC",
+      "advisor": "Anand Rathi",
+      "source": "livemint.com",
+      "side": "BUY",
+      "horizon": "Short term",
+      "date": "05 Dec 2026",
+      "sortdate": "2026-12-05",
+      "entry": 80.0,
+      "sl": 77.0,
+      "target": 86.0,
+      "cmp": null,
+      "status": "active",
+      "note": "",
+      "link": "https://www.livemint.com/market/stock-market-news/adani-power-irfc-castrol-india-mehul-kothari-of-anand-rathi-recommends-three-stocks-to-buy-under-rs-200-target-sl-11796457138211.html"
+    },
+    {
+      "id": "bp-6",
+      "symbol": "3] CASTROL INDIA",
+      "name": "3] Castrol India",
+      "advisor": "Anand Rathi",
+      "source": "livemint.com",
+      "side": "BUY",
+      "horizon": "Short term",
+      "date": "05 Dec 2026",
+      "sortdate": "2026-12-05",
+      "entry": 189.0,
+      "sl": 185.0,
+      "target": 197.0,
+      "cmp": null,
+      "status": "active",
+      "note": "",
+      "link": "https://www.livemint.com/market/stock-market-news/adani-power-irfc-castrol-india-mehul-kothari-of-anand-rathi-recommends-three-stocks-to-buy-under-rs-200-target-sl-11796457138211.html"
+    },
+    {
+      "id": "bp-17",
       "symbol": "1] TCS",
       "name": "1] TCS",
       "advisor": "Choice Broking",
@@ -255,7 +309,7 @@
       "link": "https://www.livemint.com/market/stock-market-news/best-stocks-to-buy-tcs-axis-bank-hindustan-unilever-by-sumeet-bagadia-target-stop-loss-nifty-bank-nifty-outlook-11796468577645.html"
     },
     {
-      "id": "bp-15",
+      "id": "bp-18",
       "symbol": "2] AXIS BANK",
       "name": "2] Axis Bank",
       "advisor": "Choice Broking",
@@ -273,7 +327,7 @@
       "link": "https://www.livemint.com/market/stock-market-news/best-stocks-to-buy-tcs-axis-bank-hindustan-unilever-by-sumeet-bagadia-target-stop-loss-nifty-bank-nifty-outlook-11796468577645.html"
     },
     {
-      "id": "bp-16",
+      "id": "bp-19",
       "symbol": "3] HINDUSTAN UNILEVER",
       "name": "3] Hindustan Unilever",
       "advisor": "Choice Broking",
@@ -291,7 +345,7 @@
       "link": "https://www.livemint.com/market/stock-market-news/best-stocks-to-buy-tcs-axis-bank-hindustan-unilever-by-sumeet-bagadia-target-stop-loss-nifty-bank-nifty-outlook-11796468577645.html"
     },
     {
-      "id": "bp-17",
+      "id": "bp-20",
       "symbol": "AUROBINDO PHARMA",
       "name": "Aurobindo Pharma",
       "advisor": "Motilal Oswal",
@@ -309,7 +363,7 @@
       "link": "https://timesofindia.indiatimes.com/business/india-business/top-stock-recommendations-for-december-04-2026-aurobindo-pharma-max-healthcare-institute-motilal-oswal-financial-services-stocks-to-buy-today/articleshow/136439801.cms"
     },
     {
-      "id": "bp-18",
+      "id": "bp-21",
       "symbol": "MAX HEALTHCARE INSTITUTE",
       "name": "Max Healthcare Institute",
       "advisor": "Motilal Oswal",
@@ -327,7 +381,7 @@
       "link": "https://timesofindia.indiatimes.com/business/india-business/top-stock-recommendations-for-december-04-2026-aurobindo-pharma-max-healthcare-institute-motilal-oswal-financial-services-stocks-to-buy-today/articleshow/136439801.cms"
     },
     {
-      "id": "bp-19",
+      "id": "bp-22",
       "symbol": "MOTILAL OSWAL FINANCIAL SERVICES",
       "name": "Motilal Oswal Financial Services",
       "advisor": "Motilal Oswal",
