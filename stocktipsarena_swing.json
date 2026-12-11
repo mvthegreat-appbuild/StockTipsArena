@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-11T06:32:00.429138+00:00",
-  "total": 27,
+  "updated": "2026-12-11T08:54:23.609900+00:00",
+  "total": 22,
   "trades": [
     {
       "id": "bp-7",
@@ -202,96 +202,6 @@
     },
     {
       "id": "bp-18",
-      "symbol": "GABRIEL INDIA",
-      "name": "Gabriel India",
-      "advisor": "Motilal Oswal",
-      "source": "economictimes.indiatimes.com",
-      "side": "BUY",
-      "horizon": "Short term",
-      "date": "08 Dec 2026",
-      "sortdate": "2026-12-08",
-      "entry": 1515.0,
-      "sl": 1455.0,
-      "target": 1636.0,
-      "cmp": null,
-      "status": "active",
-      "note": "",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-voltas-gabriel-india-among-5-stocks-to-buy-on-wednesday-for-good-returns/slideshow/136566622.cms"
-    },
-    {
-      "id": "bp-19",
-      "symbol": "VOLTAS",
-      "name": "Voltas",
-      "advisor": "Motilal Oswal",
-      "source": "economictimes.indiatimes.com",
-      "side": "BUY",
-      "horizon": "Short term",
-      "date": "08 Dec 2026",
-      "sortdate": "2026-12-08",
-      "entry": 1250.0,
-      "sl": 1200.0,
-      "target": 1350.0,
-      "cmp": null,
-      "status": "active",
-      "note": "",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-voltas-gabriel-india-among-5-stocks-to-buy-on-wednesday-for-good-returns/slideshow/136566622.cms"
-    },
-    {
-      "id": "bp-20",
-      "symbol": "LTM",
-      "name": "LTM",
-      "advisor": "Motilal Oswal",
-      "source": "economictimes.indiatimes.com",
-      "side": "BUY",
-      "horizon": "Short term",
-      "date": "08 Dec 2026",
-      "sortdate": "2026-12-08",
-      "entry": 4470.0,
-      "sl": 4250.0,
-      "target": 4920.0,
-      "cmp": null,
-      "status": "active",
-      "note": "",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-voltas-gabriel-india-among-5-stocks-to-buy-on-wednesday-for-good-returns/slideshow/136566622.cms"
-    },
-    {
-      "id": "bp-21",
-      "symbol": "SYNGENE",
-      "name": "Syngene",
-      "advisor": "Motilal Oswal",
-      "source": "economictimes.indiatimes.com",
-      "side": "BUY",
-      "horizon": "Short term",
-      "date": "08 Dec 2026",
-      "sortdate": "2026-12-08",
-      "entry": 467.0,
-      "sl": 444.0,
-      "target": 515.0,
-      "cmp": null,
-      "status": "active",
-      "note": "",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-voltas-gabriel-india-among-5-stocks-to-buy-on-wednesday-for-good-returns/slideshow/136566622.cms"
-    },
-    {
-      "id": "bp-22",
-      "symbol": "BANK OF INDIA",
-      "name": "Bank of India",
-      "advisor": "Motilal Oswal",
-      "source": "economictimes.indiatimes.com",
-      "side": "BUY",
-      "horizon": "Short term",
-      "date": "08 Dec 2026",
-      "sortdate": "2026-12-08",
-      "entry": 175.0,
-      "sl": 167.0,
-      "target": 192.0,
-      "cmp": null,
-      "status": "active",
-      "note": "",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-voltas-gabriel-india-among-5-stocks-to-buy-on-wednesday-for-good-returns/slideshow/136566622.cms"
-    },
-    {
-      "id": "bp-23",
       "symbol": "BDL",
       "name": "BDL",
       "advisor": "Motilal Oswal",
@@ -309,7 +219,7 @@
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/tech-picks-tata-motors-cohance-among-5-stocks-to-buy-for-up-to-20-returns-in-short-term/trading-radar/slideshow/136517642.cms?from=mdr"
     },
     {
-      "id": "bp-24",
+      "id": "bp-19",
       "symbol": "COHANCE LIFESCIENCES",
       "name": "Cohance Lifesciences",
       "advisor": "Motilal Oswal",
@@ -327,7 +237,7 @@
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/tech-picks-tata-motors-cohance-among-5-stocks-to-buy-for-up-to-20-returns-in-short-term/trading-radar/slideshow/136517642.cms?from=mdr"
     },
     {
-      "id": "bp-25",
+      "id": "bp-20",
       "symbol": "ZENSAR TECH",
       "name": "Zensar Tech",
       "advisor": "Motilal Oswal",
@@ -345,7 +255,7 @@
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/tech-picks-tata-motors-cohance-among-5-stocks-to-buy-for-up-to-20-returns-in-short-term/trading-radar/slideshow/136517642.cms?from=mdr"
     },
     {
-      "id": "bp-26",
+      "id": "bp-21",
       "symbol": "AXIS BANK",
       "name": "Axis Bank",
       "advisor": "Motilal Oswal",
@@ -363,7 +273,7 @@
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/tech-picks-tata-motors-cohance-among-5-stocks-to-buy-for-up-to-20-returns-in-short-term/trading-radar/slideshow/136517642.cms?from=mdr"
     },
     {
-      "id": "bp-27",
+      "id": "bp-22",
       "symbol": "TATA MOTORS CV",
       "name": "Tata Motors CV",
       "advisor": "Motilal Oswal",
