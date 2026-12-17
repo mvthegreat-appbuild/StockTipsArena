@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-17T09:15:54.724439+00:00",
-  "total": 9,
+  "updated": "2026-12-17T16:17:32.437675+00:00",
+  "total": 7,
   "trades": [
     {
-      "id": "bp-8",
+      "id": "bp-6",
       "symbol": "LODHA DEVELOPERS",
       "name": "Lodha Developers",
       "advisor": "Nirmal Bang",
@@ -21,7 +21,7 @@
       "link": "https://www.businesstoday.in/markets/trending-stocks/story/stocks-to-buy-mm-polycab-lodha-developers-among-top-picks-check-fresh-targets-stop-loss-573871-2026-12-17"
     },
     {
-      "id": "bp-9",
+      "id": "bp-7",
       "symbol": "CHOICE BROKING HAS ADVISED TO",
       "name": "Choice Broking has advised to",
       "advisor": "Choice Broking",
@@ -94,42 +94,6 @@
     },
     {
       "id": "bp-4",
-      "symbol": "DATA PATTERNS",
-      "name": "Data Patterns",
-      "advisor": "HDFC Securities",
-      "source": "livemint.com",
-      "side": "BUY",
-      "horizon": "Short term",
-      "date": "16 Dec 2026",
-      "sortdate": "2026-12-16",
-      "entry": 5049.0,
-      "sl": 4800.0,
-      "target": 5450.0,
-      "cmp": null,
-      "status": "active",
-      "note": "",
-      "link": "https://www.livemint.com/market/stock-market-news/data-patterns-godrej-prop-shares-top-2-stocks-to-buy-in-near-term-check-target-price-stop-loss-by-nagaraj-shetti-11797422405780.html"
-    },
-    {
-      "id": "bp-5",
-      "symbol": "GODREJ PROPERTIES",
-      "name": "Godrej Properties",
-      "advisor": "HDFC Securities",
-      "source": "livemint.com",
-      "side": "BUY",
-      "horizon": "Short term",
-      "date": "16 Dec 2026",
-      "sortdate": "2026-12-16",
-      "entry": 1911.0,
-      "sl": 1830.0,
-      "target": 2065.0,
-      "cmp": null,
-      "status": "active",
-      "note": "",
-      "link": "https://www.livemint.com/market/stock-market-news/data-patterns-godrej-prop-shares-top-2-stocks-to-buy-in-near-term-check-target-price-stop-loss-by-nagaraj-shetti-11797422405780.html"
-    },
-    {
-      "id": "bp-6",
       "symbol": "BSE",
       "name": "BSE",
       "advisor": "Motilal Oswal",
@@ -147,7 +111,7 @@
       "link": "https://www.livemint.com/market/stock-market-news/bse-navin-fluorine-international-shares-top-2-stocks-to-buy-on-15-dec-check-expected-returns-stop-loss-target-price-11797246434216.html"
     },
     {
-      "id": "bp-7",
+      "id": "bp-5",
       "symbol": "NAVIN FLUORINE",
       "name": "Navin Fluorine",
       "advisor": "Motilal Oswal",
