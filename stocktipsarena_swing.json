@@ -1,7 +1,79 @@
 {
-  "updated": "2026-12-22T09:51:26.664762+00:00",
-  "total": 17,
+  "updated": "2026-12-22T17:26:33.286041+00:00",
+  "total": 19,
   "trades": [
+    {
+      "id": "bp-10",
+      "symbol": "CYIENT",
+      "name": "Cyient",
+      "advisor": "Motilal Oswal",
+      "source": "economictimes.indiatimes.com",
+      "side": "BUY",
+      "horizon": "Short term",
+      "date": "22 Dec 2026",
+      "sortdate": "2026-12-22",
+      "entry": 1502.0,
+      "sl": 1430.0,
+      "target": 1620.0,
+      "cmp": null,
+      "status": "active",
+      "note": "",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-cyient-beml-among-4-stocks-to-buy-on-wednesday-for-strong-returns/slideshow/136956195.cms"
+    },
+    {
+      "id": "bp-11",
+      "symbol": "FIRSTSOURCE SOLUTIONS",
+      "name": "Firstsource Solutions",
+      "advisor": "Motilal Oswal",
+      "source": "economictimes.indiatimes.com",
+      "side": "BUY",
+      "horizon": "Short term",
+      "date": "22 Dec 2026",
+      "sortdate": "2026-12-22",
+      "entry": 305.0,
+      "sl": 290.0,
+      "target": 330.0,
+      "cmp": null,
+      "status": "active",
+      "note": "",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-cyient-beml-among-4-stocks-to-buy-on-wednesday-for-strong-returns/slideshow/136956195.cms"
+    },
+    {
+      "id": "bp-12",
+      "symbol": "BEML",
+      "name": "BEML",
+      "advisor": "Motilal Oswal",
+      "source": "economictimes.indiatimes.com",
+      "side": "BUY",
+      "horizon": "Short term",
+      "date": "22 Dec 2026",
+      "sortdate": "2026-12-22",
+      "entry": 305.0,
+      "sl": 290.0,
+      "target": 330.0,
+      "cmp": null,
+      "status": "active",
+      "note": "",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-cyient-beml-among-4-stocks-to-buy-on-wednesday-for-strong-returns/slideshow/136956195.cms"
+    },
+    {
+      "id": "bp-13",
+      "symbol": "ASTER DM QUALITY",
+      "name": "Aster DM Quality",
+      "advisor": "Motilal Oswal",
+      "source": "economictimes.indiatimes.com",
+      "side": "BUY",
+      "horizon": "Short term",
+      "date": "22 Dec 2026",
+      "sortdate": "2026-12-22",
+      "entry": 870.0,
+      "sl": 835.0,
+      "target": 840.0,
+      "cmp": null,
+      "status": "active",
+      "note": "",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-cyient-beml-among-4-stocks-to-buy-on-wednesday-for-strong-returns/slideshow/136956195.cms"
+    },
     {
       "id": "bp-1",
       "symbol": "1] GRASIM",
@@ -111,7 +183,7 @@
       "link": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-this-week-for-short-term-hdfc-securities-recommends-fact-emcure-pharma-capri-global-11797739437168.html"
     },
     {
-      "id": "bp-10",
+      "id": "bp-14",
       "symbol": "1] CENTRAL BANK OF INDIA",
       "name": "1] Central Bank of India",
       "advisor": "Choice Broking",
@@ -129,7 +201,7 @@
       "link": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-under-rs-100-central-bank-of-india-bajaj-housing-finance-gmr-airports-by-sumeet-bagadia-target-price-11797680380444.html"
     },
     {
-      "id": "bp-11",
+      "id": "bp-15",
       "symbol": "2] BAJAJ HOUSING FINANCE",
       "name": "2] Bajaj Housing Finance",
       "advisor": "Choice Broking",
@@ -147,7 +219,7 @@
       "link": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-under-rs-100-central-bank-of-india-bajaj-housing-finance-gmr-airports-by-sumeet-bagadia-target-price-11797680380444.html"
     },
     {
-      "id": "bp-12",
+      "id": "bp-16",
       "symbol": "3] GMR AIRPORTS",
       "name": "3] GMR Airports",
       "advisor": "Choice Broking",
@@ -219,7 +291,7 @@
       "link": "https://www.livemint.com/market/stock-market-news/top-3-stocks-to-buy-under-rs-200-central-bank-of-india-nocil-cesc-by-mehul-kothari-of-anand-rathi-target-stoploss-11797656032434.html"
     },
     {
-      "id": "bp-13",
+      "id": "bp-17",
       "symbol": "MCX",
       "name": "MCX",
       "advisor": "Motilal Oswal",
@@ -237,7 +309,7 @@
       "link": "https://www.livemint.com/market/stock-market-news/mcx-lupin-eternal-shares-top-3-stocks-to-buy-on-18-dec-check-expected-returns-stop-loss-target-price-11797556121408.html"
     },
     {
-      "id": "bp-14",
+      "id": "bp-18",
       "symbol": "LUPIN",
       "name": "Lupin",
       "advisor": "Motilal Oswal",
@@ -255,7 +327,7 @@
       "link": "https://www.livemint.com/market/stock-market-news/mcx-lupin-eternal-shares-top-3-stocks-to-buy-on-18-dec-check-expected-returns-stop-loss-target-price-11797556121408.html"
     },
     {
-      "id": "bp-15",
+      "id": "bp-19",
       "symbol": "ETERNAL",
       "name": "Eternal",
       "advisor": "Motilal Oswal",
@@ -271,42 +343,6 @@
       "status": "active",
       "note": "",
       "link": "https://www.livemint.com/market/stock-market-news/mcx-lupin-eternal-shares-top-3-stocks-to-buy-on-18-dec-check-expected-returns-stop-loss-target-price-11797556121408.html"
-    },
-    {
-      "id": "bp-16",
-      "symbol": "NEULAND LABS",
-      "name": "Neuland Labs",
-      "advisor": "Motilal Oswal",
-      "source": "economictimes.indiatimes.com",
-      "side": "BUY",
-      "horizon": "Short term",
-      "date": "14 Dec 2026",
-      "sortdate": "2026-12-14",
-      "entry": 23110.0,
-      "sl": 22185.0,
-      "target": 24598.0,
-      "cmp": null,
-      "status": "active",
-      "note": "",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-sun-pharma-among-2-stocks-to-buy-on-tuesday-for-strong-returns/articleshow/136734179.cms?from=mdr"
-    },
-    {
-      "id": "bp-17",
-      "symbol": "SUN PHARMA",
-      "name": "Sun Pharma",
-      "advisor": "Motilal Oswal",
-      "source": "economictimes.indiatimes.com",
-      "side": "BUY",
-      "horizon": "Short term",
-      "date": "14 Dec 2026",
-      "sortdate": "2026-12-14",
-      "entry": 1990.0,
-      "sl": 1910.0,
-      "target": 2149.0,
-      "cmp": null,
-      "status": "active",
-      "note": "",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-sun-pharma-among-2-stocks-to-buy-on-tuesday-for-strong-returns/articleshow/136734179.cms?from=mdr"
     }
   ]
 }
