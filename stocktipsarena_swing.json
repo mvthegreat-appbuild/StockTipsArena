@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-21T20:05:13.482480+00:00",
-  "total": 18,
+  "updated": "2026-12-22T09:51:26.664762+00:00",
+  "total": 17,
   "trades": [
     {
       "id": "bp-1",
@@ -274,57 +274,39 @@
     },
     {
       "id": "bp-16",
-      "symbol": "LUPIN",
-      "name": "Lupin",
+      "symbol": "NEULAND LABS",
+      "name": "Neuland Labs",
       "advisor": "Motilal Oswal",
       "source": "economictimes.indiatimes.com",
       "side": "BUY",
       "horizon": "Short term",
-      "date": "16 Dec 2026",
-      "sortdate": "2026-12-16",
-      "entry": 2150.0,
-      "sl": 2064.0,
-      "target": 2388.0,
+      "date": "14 Dec 2026",
+      "sortdate": "2026-12-14",
+      "entry": 23110.0,
+      "sl": 22185.0,
+      "target": 24598.0,
       "cmp": null,
       "status": "active",
       "note": "",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-lupin-allied-blenders-among-5-stocks-to-buy-on-thursday-for-strong-returns/slideshow/136797122.cms"
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-sun-pharma-among-2-stocks-to-buy-on-tuesday-for-strong-returns/articleshow/136734179.cms?from=mdr"
     },
     {
       "id": "bp-17",
-      "symbol": "LOTUS DEVELOPERS",
-      "name": "Lotus Developers",
+      "symbol": "SUN PHARMA",
+      "name": "Sun Pharma",
       "advisor": "Motilal Oswal",
       "source": "economictimes.indiatimes.com",
       "side": "BUY",
       "horizon": "Short term",
-      "date": "16 Dec 2026",
-      "sortdate": "2026-12-16",
-      "entry": 240.0,
-      "sl": 227.0,
-      "target": 265.0,
+      "date": "14 Dec 2026",
+      "sortdate": "2026-12-14",
+      "entry": 1990.0,
+      "sl": 1910.0,
+      "target": 2149.0,
       "cmp": null,
       "status": "active",
       "note": "",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-lupin-allied-blenders-among-5-stocks-to-buy-on-thursday-for-strong-returns/slideshow/136797122.cms"
-    },
-    {
-      "id": "bp-18",
-      "symbol": "BRITANNIA",
-      "name": "Britannia",
-      "advisor": "Motilal Oswal",
-      "source": "economictimes.indiatimes.com",
-      "side": "BUY",
-      "horizon": "Short term",
-      "date": "16 Dec 2026",
-      "sortdate": "2026-12-16",
-      "entry": 4935.0,
-      "sl": 4700.0,
-      "target": 5400.0,
-      "cmp": null,
-      "status": "active",
-      "note": "",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-lupin-allied-blenders-among-5-stocks-to-buy-on-thursday-for-strong-returns/slideshow/136797122.cms"
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-sun-pharma-among-2-stocks-to-buy-on-tuesday-for-strong-returns/articleshow/136734179.cms?from=mdr"
     }
   ]
 }
