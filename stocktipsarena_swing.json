@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-23T17:03:08.945088+00:00",
+  "updated": "2026-12-24T09:50:20.936315+00:00",
   "total": 18,
   "trades": [
     {
-      "id": "bp-4",
+      "id": "bp-7",
       "symbol": "ASK AUTOMOTIVE",
       "name": "ASK Automotive",
       "advisor": "Motilal Oswal",
@@ -21,7 +21,7 @@
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-paytm-medanta-among-3-stocks-to-buy-on-thursday-for-solid-returns/slideshow/136990469.cms"
     },
     {
-      "id": "bp-5",
+      "id": "bp-8",
       "symbol": "PAYTM",
       "name": "Paytm",
       "advisor": "Motilal Oswal",
@@ -39,7 +39,7 @@
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-paytm-medanta-among-3-stocks-to-buy-on-thursday-for-solid-returns/slideshow/136990469.cms"
     },
     {
-      "id": "bp-6",
+      "id": "bp-9",
       "symbol": "MEDANTA",
       "name": "Medanta",
       "advisor": "Motilal Oswal",
@@ -93,7 +93,7 @@
       "link": "https://rajasthan.economictimes.indiatimes.com/news/deals-investment/three-stock-picks-for-december-23-as-mehul-kothari-flags-titan-infosys-and-avanti-feeds/136968648"
     },
     {
-      "id": "bp-7",
+      "id": "bp-10",
       "symbol": "CYIENT",
       "name": "Cyient",
       "advisor": "Motilal Oswal",
@@ -111,7 +111,7 @@
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-cyient-beml-among-4-stocks-to-buy-on-wednesday-for-strong-returns/slideshow/136956195.cms"
     },
     {
-      "id": "bp-8",
+      "id": "bp-11",
       "symbol": "FIRSTSOURCE SOLUTIONS",
       "name": "Firstsource Solutions",
       "advisor": "Motilal Oswal",
@@ -129,7 +129,7 @@
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-cyient-beml-among-4-stocks-to-buy-on-wednesday-for-strong-returns/slideshow/136956195.cms"
     },
     {
-      "id": "bp-9",
+      "id": "bp-12",
       "symbol": "BEML",
       "name": "BEML",
       "advisor": "Motilal Oswal",
@@ -147,7 +147,7 @@
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-cyient-beml-among-4-stocks-to-buy-on-wednesday-for-strong-returns/slideshow/136956195.cms"
     },
     {
-      "id": "bp-10",
+      "id": "bp-13",
       "symbol": "ASTER DM QUALITY",
       "name": "Aster DM Quality",
       "advisor": "Motilal Oswal",
@@ -219,7 +219,61 @@
       "link": "https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-ganesh-dongre-of-anand-rathi-recommends-grasim-dr-reddys-lab-sbi-shares-targets-market-view-11797756272112.html"
     },
     {
-      "id": "bp-11",
+      "id": "bp-4",
+      "symbol": "1] CENTRAL BANK OF INDIA",
+      "name": "1] Central Bank of India",
+      "advisor": "Anand Rathi",
+      "source": "livemint.com",
+      "side": "BUY",
+      "horizon": "Short term",
+      "date": "19 Dec 2026",
+      "sortdate": "2026-12-19",
+      "entry": 33.0,
+      "sl": 32.0,
+      "target": 35.0,
+      "cmp": null,
+      "status": "active",
+      "note": "",
+      "link": "https://www.livemint.com/market/stock-market-news/top-3-stocks-to-buy-under-rs-200-central-bank-of-india-nocil-cesc-by-mehul-kothari-of-anand-rathi-target-stoploss-11797656032434.html"
+    },
+    {
+      "id": "bp-5",
+      "symbol": "2] NOCIL",
+      "name": "2] NOCIL",
+      "advisor": "Anand Rathi",
+      "source": "livemint.com",
+      "side": "BUY",
+      "horizon": "Short term",
+      "date": "19 Dec 2026",
+      "sortdate": "2026-12-19",
+      "entry": 132.0,
+      "sl": 125.0,
+      "target": 144.0,
+      "cmp": null,
+      "status": "active",
+      "note": "",
+      "link": "https://www.livemint.com/market/stock-market-news/top-3-stocks-to-buy-under-rs-200-central-bank-of-india-nocil-cesc-by-mehul-kothari-of-anand-rathi-target-stoploss-11797656032434.html"
+    },
+    {
+      "id": "bp-6",
+      "symbol": "3] CESC",
+      "name": "3] CESC",
+      "advisor": "Anand Rathi",
+      "source": "livemint.com",
+      "side": "BUY",
+      "horizon": "Short term",
+      "date": "19 Dec 2026",
+      "sortdate": "2026-12-19",
+      "entry": 132.0,
+      "sl": 124.0,
+      "target": 146.0,
+      "cmp": null,
+      "status": "active",
+      "note": "",
+      "link": "https://www.livemint.com/market/stock-market-news/top-3-stocks-to-buy-under-rs-200-central-bank-of-india-nocil-cesc-by-mehul-kothari-of-anand-rathi-target-stoploss-11797656032434.html"
+    },
+    {
+      "id": "bp-14",
       "symbol": "1] NESTLE INDIA",
       "name": "1] Nestle India",
       "advisor": "Choice Broking",
@@ -237,7 +291,7 @@
       "link": "https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-nestle-india-tech-mahindra-lt-by-sumeet-bagadia-target-price-stop-loss-market-outlook-11797650147974.html"
     },
     {
-      "id": "bp-12",
+      "id": "bp-15",
       "symbol": "2] TECH MAHINDRA",
       "name": "2] Tech Mahindra",
       "advisor": "Choice Broking",
@@ -255,7 +309,7 @@
       "link": "https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-nestle-india-tech-mahindra-lt-by-sumeet-bagadia-target-price-stop-loss-market-outlook-11797650147974.html"
     },
     {
-      "id": "bp-13",
+      "id": "bp-16",
       "symbol": "3] LT",
       "name": "3] LT",
       "advisor": "Choice Broking",
@@ -271,60 +325,6 @@
       "status": "active",
       "note": "",
       "link": "https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-nestle-india-tech-mahindra-lt-by-sumeet-bagadia-target-price-stop-loss-market-outlook-11797650147974.html"
-    },
-    {
-      "id": "bp-14",
-      "symbol": "MCX",
-      "name": "MCX",
-      "advisor": "Motilal Oswal",
-      "source": "livemint.com",
-      "side": "BUY",
-      "horizon": "Short term",
-      "date": "18 Dec 2026",
-      "sortdate": "2026-12-18",
-      "entry": 4053.0,
-      "sl": 3930.0,
-      "target": 4300.0,
-      "cmp": null,
-      "status": "active",
-      "note": "",
-      "link": "https://www.livemint.com/market/stock-market-news/mcx-lupin-eternal-shares-top-3-stocks-to-buy-on-18-dec-check-expected-returns-stop-loss-target-price-11797556121408.html"
-    },
-    {
-      "id": "bp-15",
-      "symbol": "LUPIN",
-      "name": "Lupin",
-      "advisor": "Motilal Oswal",
-      "source": "livemint.com",
-      "side": "BUY",
-      "horizon": "Short term",
-      "date": "18 Dec 2026",
-      "sortdate": "2026-12-18",
-      "entry": 2202.0,
-      "sl": 2130.0,
-      "target": 2330.0,
-      "cmp": null,
-      "status": "active",
-      "note": "",
-      "link": "https://www.livemint.com/market/stock-market-news/mcx-lupin-eternal-shares-top-3-stocks-to-buy-on-18-dec-check-expected-returns-stop-loss-target-price-11797556121408.html"
-    },
-    {
-      "id": "bp-16",
-      "symbol": "ETERNAL",
-      "name": "Eternal",
-      "advisor": "Motilal Oswal",
-      "source": "livemint.com",
-      "side": "BUY",
-      "horizon": "Short term",
-      "date": "18 Dec 2026",
-      "sortdate": "2026-12-18",
-      "entry": 412.0,
-      "sl": 399.0,
-      "target": 436.0,
-      "cmp": null,
-      "status": "active",
-      "note": "",
-      "link": "https://www.livemint.com/market/stock-market-news/mcx-lupin-eternal-shares-top-3-stocks-to-buy-on-18-dec-check-expected-returns-stop-loss-target-price-11797556121408.html"
     }
   ]
 }
