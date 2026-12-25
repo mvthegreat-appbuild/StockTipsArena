@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-24T17:03:11.581173+00:00",
-  "total": 12,
+  "updated": "2026-12-25T09:53:43.640233+00:00",
+  "total": 9,
   "trades": [
     {
       "id": "bp-1",
@@ -57,7 +57,7 @@
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-paytm-medanta-among-3-stocks-to-buy-on-thursday-for-solid-returns/slideshow/136990469.cms"
     },
     {
-      "id": "bp-11",
+      "id": "bp-8",
       "symbol": "TITAN COMPANY",
       "name": "Titan Company",
       "advisor": "Anand Rathi",
@@ -75,7 +75,7 @@
       "link": "https://rajasthan.economictimes.indiatimes.com/news/deals-investment/three-stock-picks-for-december-23-as-mehul-kothari-flags-titan-infosys-and-avanti-feeds/136968648"
     },
     {
-      "id": "bp-12",
+      "id": "bp-9",
       "symbol": "INFOSYS IS ON KOTHARI'S",
       "name": "Infosys is on Kothari's",
       "advisor": "Anand Rathi",
@@ -163,60 +163,6 @@
       "status": "active",
       "note": "",
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-cyient-beml-among-4-stocks-to-buy-on-wednesday-for-strong-returns/slideshow/136956195.cms"
-    },
-    {
-      "id": "bp-8",
-      "symbol": "MCX",
-      "name": "MCX",
-      "advisor": "Motilal Oswal",
-      "source": "livemint.com",
-      "side": "BUY",
-      "horizon": "Short term",
-      "date": "18 Dec 2026",
-      "sortdate": "2026-12-18",
-      "entry": 4053.0,
-      "sl": 3930.0,
-      "target": 4300.0,
-      "cmp": null,
-      "status": "active",
-      "note": "",
-      "link": "https://www.livemint.com/market/stock-market-news/mcx-lupin-eternal-shares-top-3-stocks-to-buy-on-18-dec-check-expected-returns-stop-loss-target-price-11797556121408.html"
-    },
-    {
-      "id": "bp-9",
-      "symbol": "LUPIN",
-      "name": "Lupin",
-      "advisor": "Motilal Oswal",
-      "source": "livemint.com",
-      "side": "BUY",
-      "horizon": "Short term",
-      "date": "18 Dec 2026",
-      "sortdate": "2026-12-18",
-      "entry": 2202.0,
-      "sl": 2130.0,
-      "target": 2330.0,
-      "cmp": null,
-      "status": "active",
-      "note": "",
-      "link": "https://www.livemint.com/market/stock-market-news/mcx-lupin-eternal-shares-top-3-stocks-to-buy-on-18-dec-check-expected-returns-stop-loss-target-price-11797556121408.html"
-    },
-    {
-      "id": "bp-10",
-      "symbol": "ETERNAL",
-      "name": "Eternal",
-      "advisor": "Motilal Oswal",
-      "source": "livemint.com",
-      "side": "BUY",
-      "horizon": "Short term",
-      "date": "18 Dec 2026",
-      "sortdate": "2026-12-18",
-      "entry": 412.0,
-      "sl": 399.0,
-      "target": 436.0,
-      "cmp": null,
-      "status": "active",
-      "note": "",
-      "link": "https://www.livemint.com/market/stock-market-news/mcx-lupin-eternal-shares-top-3-stocks-to-buy-on-18-dec-check-expected-returns-stop-loss-target-price-11797556121408.html"
     }
   ]
 }
