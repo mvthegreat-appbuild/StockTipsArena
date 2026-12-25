@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-25T09:53:43.640233+00:00",
-  "total": 9,
+  "updated": "2026-12-25T17:04:14.132062+00:00",
+  "total": 12,
   "trades": [
     {
-      "id": "bp-1",
+      "id": "bp-4",
       "symbol": "ASK AUTOMOTIVE",
       "name": "ASK Automotive",
       "advisor": "Motilal Oswal",
@@ -21,7 +21,7 @@
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-paytm-medanta-among-3-stocks-to-buy-on-thursday-for-solid-returns/slideshow/136990469.cms"
     },
     {
-      "id": "bp-2",
+      "id": "bp-5",
       "symbol": "PAYTM",
       "name": "Paytm",
       "advisor": "Motilal Oswal",
@@ -39,7 +39,7 @@
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-paytm-medanta-among-3-stocks-to-buy-on-thursday-for-solid-returns/slideshow/136990469.cms"
     },
     {
-      "id": "bp-3",
+      "id": "bp-6",
       "symbol": "MEDANTA",
       "name": "Medanta",
       "advisor": "Motilal Oswal",
@@ -57,7 +57,7 @@
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-paytm-medanta-among-3-stocks-to-buy-on-thursday-for-solid-returns/slideshow/136990469.cms"
     },
     {
-      "id": "bp-8",
+      "id": "bp-11",
       "symbol": "TITAN COMPANY",
       "name": "Titan Company",
       "advisor": "Anand Rathi",
@@ -75,7 +75,7 @@
       "link": "https://rajasthan.economictimes.indiatimes.com/news/deals-investment/three-stock-picks-for-december-23-as-mehul-kothari-flags-titan-infosys-and-avanti-feeds/136968648"
     },
     {
-      "id": "bp-9",
+      "id": "bp-12",
       "symbol": "INFOSYS IS ON KOTHARI'S",
       "name": "Infosys is on Kothari's",
       "advisor": "Anand Rathi",
@@ -93,7 +93,7 @@
       "link": "https://rajasthan.economictimes.indiatimes.com/news/deals-investment/three-stock-picks-for-december-23-as-mehul-kothari-flags-titan-infosys-and-avanti-feeds/136968648"
     },
     {
-      "id": "bp-4",
+      "id": "bp-7",
       "symbol": "CYIENT",
       "name": "Cyient",
       "advisor": "Motilal Oswal",
@@ -111,7 +111,7 @@
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-cyient-beml-among-4-stocks-to-buy-on-wednesday-for-strong-returns/slideshow/136956195.cms"
     },
     {
-      "id": "bp-5",
+      "id": "bp-8",
       "symbol": "FIRSTSOURCE SOLUTIONS",
       "name": "Firstsource Solutions",
       "advisor": "Motilal Oswal",
@@ -129,7 +129,7 @@
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-cyient-beml-among-4-stocks-to-buy-on-wednesday-for-strong-returns/slideshow/136956195.cms"
     },
     {
-      "id": "bp-6",
+      "id": "bp-9",
       "symbol": "BEML",
       "name": "BEML",
       "advisor": "Motilal Oswal",
@@ -147,7 +147,7 @@
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-cyient-beml-among-4-stocks-to-buy-on-wednesday-for-strong-returns/slideshow/136956195.cms"
     },
     {
-      "id": "bp-7",
+      "id": "bp-10",
       "symbol": "ASTER DM QUALITY",
       "name": "Aster DM Quality",
       "advisor": "Motilal Oswal",
@@ -163,6 +163,60 @@
       "status": "active",
       "note": "",
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-cyient-beml-among-4-stocks-to-buy-on-wednesday-for-strong-returns/slideshow/136956195.cms"
+    },
+    {
+      "id": "bp-1",
+      "symbol": "FACT STOCK",
+      "name": "FACT stock",
+      "advisor": "HDFC Securities",
+      "source": "livemint.com",
+      "side": "BUY",
+      "horizon": "Short term",
+      "date": "20 Dec 2026",
+      "sortdate": "2026-12-20",
+      "entry": 817.0,
+      "sl": 775.0,
+      "target": 885.0,
+      "cmp": null,
+      "status": "active",
+      "note": "",
+      "link": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-this-week-for-short-term-hdfc-securities-recommends-fact-emcure-pharma-capri-global-11797739437168.html"
+    },
+    {
+      "id": "bp-2",
+      "symbol": "EMCURE PHARMACEUTICALS STOCK",
+      "name": "Emcure Pharmaceuticals stock",
+      "advisor": "HDFC Securities",
+      "source": "livemint.com",
+      "side": "BUY",
+      "horizon": "Short term",
+      "date": "20 Dec 2026",
+      "sortdate": "2026-12-20",
+      "entry": 2325.0,
+      "sl": 2235.0,
+      "target": 2510.0,
+      "cmp": null,
+      "status": "active",
+      "note": "",
+      "link": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-this-week-for-short-term-hdfc-securities-recommends-fact-emcure-pharma-capri-global-11797739437168.html"
+    },
+    {
+      "id": "bp-3",
+      "symbol": "CAPRI GLOBAL CAPITAL STOCK",
+      "name": "Capri Global Capital stock",
+      "advisor": "HDFC Securities",
+      "source": "livemint.com",
+      "side": "BUY",
+      "horizon": "Short term",
+      "date": "20 Dec 2026",
+      "sortdate": "2026-12-20",
+      "entry": 256.5,
+      "sl": 245.0,
+      "target": 280.0,
+      "cmp": null,
+      "status": "active",
+      "note": "",
+      "link": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-this-week-for-short-term-hdfc-securities-recommends-fact-emcure-pharma-capri-global-11797739437168.html"
     }
   ]
 }
