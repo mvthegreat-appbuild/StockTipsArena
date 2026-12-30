@@ -1,7 +1,43 @@
 {
-  "updated": "2026-12-29T18:32:49.766346+00:00",
-  "total": 18,
+  "updated": "2026-12-30T10:16:27.362160+00:00",
+  "total": 17,
   "trades": [
+    {
+      "id": "bp-16",
+      "symbol": "ARCHEAN CHEMICALS",
+      "name": "Archean Chemicals",
+      "advisor": "Brokerage",
+      "source": "businesstoday.in",
+      "side": "BUY",
+      "horizon": "Short term",
+      "date": "30 Dec 2026",
+      "sortdate": "2026-12-30",
+      "entry": 522.0,
+      "sl": 510.0,
+      "target": 650.0,
+      "cmp": null,
+      "status": "active",
+      "note": "",
+      "link": "https://www.businesstoday.in/markets/trending-stocks/story/welspun-corp-zensar-tech-kei-archean-among-top-stocks-picks-for-2027-check-price-targets-576304-2026-12-30"
+    },
+    {
+      "id": "bp-17",
+      "symbol": "DIPESH SARAOGI HAS A",
+      "name": "Dipesh Saraogi has a",
+      "advisor": "Choice Broking",
+      "source": "news9live.com",
+      "side": "BUY",
+      "horizon": "Short term",
+      "date": "30 Dec 2026",
+      "sortdate": "2026-12-30",
+      "entry": 145.3,
+      "sl": 137.0,
+      "target": 162.0,
+      "cmp": null,
+      "status": "active",
+      "note": "",
+      "link": "https://www.news9live.com/business/markets/brokerage-issues-buy-call-and-target-price-for-gujarat-ambuja-exports-shaily-engineering-plastics-and-affle-3i-3037962"
+    },
     {
       "id": "bp-1",
       "symbol": "ALLIED BLENDERS",
@@ -75,7 +111,7 @@
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-motilal-oswal-among-4-stocks-to-buy-on-wednesday-for-strong-returns/slideshow/137145366.cms"
     },
     {
-      "id": "bp-11",
+      "id": "bp-8",
       "symbol": "HEG ADVANCED MATERIALS",
       "name": "HEG Advanced Materials",
       "advisor": "Motilal Oswal",
@@ -93,7 +129,7 @@
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/tech-picks-eternal-among-4-stocks-to-buy-for-healthy-returns-in-short-term/slideshow/137097054.cms"
     },
     {
-      "id": "bp-12",
+      "id": "bp-9",
       "symbol": "LIC HOUSING FINANCE",
       "name": "LIC Housing Finance",
       "advisor": "Motilal Oswal",
@@ -111,7 +147,7 @@
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/tech-picks-eternal-among-4-stocks-to-buy-for-healthy-returns-in-short-term/slideshow/137097054.cms"
     },
     {
-      "id": "bp-13",
+      "id": "bp-10",
       "symbol": "ETERNAL",
       "name": "Eternal",
       "advisor": "Motilal Oswal",
@@ -129,7 +165,7 @@
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/tech-picks-eternal-among-4-stocks-to-buy-for-healthy-returns-in-short-term/slideshow/137097054.cms"
     },
     {
-      "id": "bp-14",
+      "id": "bp-11",
       "symbol": "CIPLA",
       "name": "Cipla",
       "advisor": "Motilal Oswal",
@@ -201,7 +237,7 @@
       "link": "https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-ganesh-dongre-of-anand-rathi-recommends-pnb-reliance-ashok-leyland-shares-target-stoploss-11798344253466.html"
     },
     {
-      "id": "bp-15",
+      "id": "bp-12",
       "symbol": "RECOMMENDATION",
       "name": "Recommendation",
       "advisor": "Religare",
@@ -219,7 +255,7 @@
       "link": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-this-week-for-short-term-gokaldas-exports-natco-pharma-engineers-india-adani-power-11798338198064.html"
     },
     {
-      "id": "bp-16",
+      "id": "bp-13",
       "symbol": "RECOMMENDATION",
       "name": "Recommendation",
       "advisor": "Religare",
@@ -237,7 +273,7 @@
       "link": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-this-week-for-short-term-gokaldas-exports-natco-pharma-engineers-india-adani-power-11798338198064.html"
     },
     {
-      "id": "bp-17",
+      "id": "bp-14",
       "symbol": "RECOMMENDATION",
       "name": "Recommendation",
       "advisor": "Religare",
@@ -255,7 +291,7 @@
       "link": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-this-week-for-short-term-gokaldas-exports-natco-pharma-engineers-india-adani-power-11798338198064.html"
     },
     {
-      "id": "bp-18",
+      "id": "bp-15",
       "symbol": "RECOMMENDATION",
       "name": "Recommendation",
       "advisor": "Religare",
@@ -271,60 +307,6 @@
       "status": "active",
       "note": "",
       "link": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-this-week-for-short-term-gokaldas-exports-natco-pharma-engineers-india-adani-power-11798338198064.html"
-    },
-    {
-      "id": "bp-8",
-      "symbol": "1] PNB",
-      "name": "1] PNB",
-      "advisor": "Anand Rathi",
-      "source": "livemint.com",
-      "side": "BUY",
-      "horizon": "Short term",
-      "date": "26 Dec 2026",
-      "sortdate": "2026-12-26",
-      "entry": 142.0,
-      "sl": 138.0,
-      "target": 148.0,
-      "cmp": null,
-      "status": "active",
-      "note": "",
-      "link": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-under-rs-200-mehul-kothari-of-anand-rathi-recommends-three-shares-pnb-samvardhana-motherson-sintercom-11798257123014.html"
-    },
-    {
-      "id": "bp-9",
-      "symbol": "2] SAMVARDHANA MOTHERSON",
-      "name": "2] Samvardhana Motherson",
-      "advisor": "Anand Rathi",
-      "source": "livemint.com",
-      "side": "BUY",
-      "horizon": "Short term",
-      "date": "26 Dec 2026",
-      "sortdate": "2026-12-26",
-      "entry": 164.0,
-      "sl": 160.0,
-      "target": 174.0,
-      "cmp": null,
-      "status": "active",
-      "note": "",
-      "link": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-under-rs-200-mehul-kothari-of-anand-rathi-recommends-three-shares-pnb-samvardhana-motherson-sintercom-11798257123014.html"
-    },
-    {
-      "id": "bp-10",
-      "symbol": "3] SINTERCOM INDIA",
-      "name": "3] Sintercom India",
-      "advisor": "Anand Rathi",
-      "source": "livemint.com",
-      "side": "BUY",
-      "horizon": "Short term",
-      "date": "26 Dec 2026",
-      "sortdate": "2026-12-26",
-      "entry": 68.0,
-      "sl": 64.0,
-      "target": 76.0,
-      "cmp": null,
-      "status": "active",
-      "note": "",
-      "link": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-under-rs-200-mehul-kothari-of-anand-rathi-recommends-three-shares-pnb-samvardhana-motherson-sintercom-11798257123014.html"
     }
   ]
 }
