@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-30T18:17:54.689958+00:00",
-  "total": 15,
+  "updated": "2026-12-31T10:09:38.490796+00:00",
+  "total": 18,
   "trades": [
+    {
+      "id": "bp-18",
+      "symbol": "HINDALCO WITH A STOP-LOSS",
+      "name": "Hindalco with a stop-loss",
+      "advisor": "Brokerage",
+      "source": "livemint.com",
+      "side": "BUY",
+      "horizon": "Short term",
+      "date": "31 Dec 2026",
+      "sortdate": "2026-12-31",
+      "entry": 880.0,
+      "sl": 880.0,
+      "target": 940.0,
+      "cmp": null,
+      "status": "active",
+      "note": "",
+      "link": "https://www.livemint.com/market/stock-market-news/hindalco-shares-rise-5-amid-rally-in-sensex-nifty-experts-remain-bullish-check-target-stop-loss-returns-11798689734682.html"
+    },
     {
       "id": "bp-5",
       "symbol": "LODHA DEVELOPERS",
@@ -37,24 +55,6 @@
       "status": "active",
       "note": "",
       "link": "https://www.livemint.com/market/stock-market-news/lodha-bharat-dynamics-shares-top-2-stocks-to-buy-or-sell-in-near-term-check-target-price-stop-loss-by-nagaraj-shetti-11798628814712.html"
-    },
-    {
-      "id": "bp-15",
-      "symbol": "ARCHEAN CHEMICALS",
-      "name": "Archean Chemicals",
-      "advisor": "Brokerage",
-      "source": "businesstoday.in",
-      "side": "BUY",
-      "horizon": "Short term",
-      "date": "30 Dec 2026",
-      "sortdate": "2026-12-30",
-      "entry": 522.0,
-      "sl": 510.0,
-      "target": 650.0,
-      "cmp": null,
-      "status": "active",
-      "note": "",
-      "link": "https://www.businesstoday.in/markets/trending-stocks/story/welspun-corp-zensar-tech-kei-archean-among-top-stocks-picks-for-2027-check-price-targets-576304-2026-12-30"
     },
     {
       "id": "bp-1",
@@ -271,6 +271,60 @@
       "status": "active",
       "note": "",
       "link": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-this-week-for-short-term-gokaldas-exports-natco-pharma-engineers-india-adani-power-11798338198064.html"
+    },
+    {
+      "id": "bp-15",
+      "symbol": "ASK AUTOMOTIVE",
+      "name": "ASK Automotive",
+      "advisor": "Motilal Oswal",
+      "source": "economictimes.indiatimes.com",
+      "side": "BUY",
+      "horizon": "Short term",
+      "date": "23 Dec 2026",
+      "sortdate": "2026-12-23",
+      "entry": 624.0,
+      "sl": 586.0,
+      "target": 700.0,
+      "cmp": null,
+      "status": "active",
+      "note": "",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-paytm-medanta-among-3-stocks-to-buy-on-thursday-for-solid-returns/buy-medanta-at-rs-1582-stop-loss-rs-1510-target-rs-1730/slideshow/136990438.cms?from=mdr"
+    },
+    {
+      "id": "bp-16",
+      "symbol": "PAYTM",
+      "name": "Paytm",
+      "advisor": "Motilal Oswal",
+      "source": "economictimes.indiatimes.com",
+      "side": "BUY",
+      "horizon": "Short term",
+      "date": "23 Dec 2026",
+      "sortdate": "2026-12-23",
+      "entry": 1676.0,
+      "sl": 1625.0,
+      "target": 1775.0,
+      "cmp": null,
+      "status": "active",
+      "note": "",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-paytm-medanta-among-3-stocks-to-buy-on-thursday-for-solid-returns/buy-medanta-at-rs-1582-stop-loss-rs-1510-target-rs-1730/slideshow/136990438.cms?from=mdr"
+    },
+    {
+      "id": "bp-17",
+      "symbol": "MEDANTA",
+      "name": "Medanta",
+      "advisor": "Motilal Oswal",
+      "source": "economictimes.indiatimes.com",
+      "side": "BUY",
+      "horizon": "Short term",
+      "date": "23 Dec 2026",
+      "sortdate": "2026-12-23",
+      "entry": 1582.0,
+      "sl": 1510.0,
+      "target": 1730.0,
+      "cmp": null,
+      "status": "active",
+      "note": "",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-paytm-medanta-among-3-stocks-to-buy-on-thursday-for-solid-returns/buy-medanta-at-rs-1582-stop-loss-rs-1510-target-rs-1730/slideshow/136990438.cms?from=mdr"
     }
   ]
 }
